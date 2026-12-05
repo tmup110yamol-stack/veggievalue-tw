@@ -1,0 +1,51 @@
+name: Daily MOA FarmTransData Fetch
+
+env:
+  TZ: Asia/Taipei
+
+concurrency:
+  group: daily-moa-fetch
+  cancel-in-progress: false
+
+on:
+  schedule:
+    # 06:30, 08:00, 10:00 Asia/Taipei (UTC+8)
+    - cron: "30 22 * * *"
+    - cron: "0 0 * * *"
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-moa-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch MOA FarmTransData and generate static JSON
+        run: npx tsx scripts/fetch_moa.ts
+
+      - name: Commit updated daily prices if changed
+        run: |
+          git config user.name "veggievalue-bot"
+          git config user.email "bot@veggievalue.tw"
+          git add public/data/
+          if git diff --cached --quiet; then
+            echo "No changes to public/data/"
+          else
+            git commit -m "chore(data): update daily MOA wholesale prices ($(TZ=Asia/Taipei date +%Y-%m-%d))"
+            git pull --rebase origin HEAD
+            git push
+          fi

@@ -1,0 +1,6 @@
+/manifest.json
+  Cache-Control: public, max-age=0, must-revalidate
+/data/manifest.json
+  Cache-Control: no-cache, no-store, must-revalidate
+/data/daily_prices.json
+  Cache-Control: public, max-age=300

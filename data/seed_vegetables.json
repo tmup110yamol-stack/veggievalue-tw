@@ -1,0 +1,4074 @@
+[
+  {
+    "food_id": "VEG_001",
+    "common_name": "高麗菜",
+    "aliases": [
+      "甘藍",
+      "包心菜",
+      "高麗菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LA1",
+      "LA2"
+    ],
+    "moa_crop_name_hints": [
+      "甘藍-初秋",
+      "甘藍-改良種"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E30001",
+    "tfnd_part_desc": "生鮮去外葉及硬梗（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.09,
+    "shelf_life_days": 14,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 23,
+        "sd": 2.5
+      },
+      "protein": {
+        "mean": 1.3,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.1,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 187,
+        "sd": 16
+      },
+      "calcium": {
+        "mean": 47,
+        "sd": 11
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應（平地 11～4 月最脆甜便宜、高山 5～10 月）"
+  },
+  {
+    "food_id": "VEG_002",
+    "common_name": "空心菜",
+    "aliases": [
+      "蕹菜",
+      "甕菜",
+      "空心菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LF2",
+      "LF3"
+    ],
+    "moa_crop_name_hints": [
+      "蕹菜-小葉",
+      "蕹菜-水蕹菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5600103",
+    "tfnd_part_desc": "生鮮去粗梗及黃葉（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.233,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 22,
+        "sd": 2.8
+      },
+      "protein": {
+        "mean": 1.9,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 2.1,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 312,
+        "sd": 38
+      },
+      "calcium": {
+        "mean": 78,
+        "sd": 14
+      },
+      "iron": {
+        "mean": 2.6,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，4～10 月盛產"
+  },
+  {
+    "food_id": "VEG_003",
+    "common_name": "地瓜葉",
+    "aliases": [
+      "甘藷葉",
+      "番薯葉",
+      "地瓜葉"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LO1"
+    ],
+    "moa_crop_name_hints": [
+      "甘薯葉"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3100101",
+    "tfnd_part_desc": "生鮮去老梗及黃葉（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.201,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 28,
+        "sd": 3.1
+      },
+      "protein": {
+        "mean": 3.2,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 3.3,
+        "sd": 0.5
+      },
+      "potassium": {
+        "mean": 401,
+        "sd": 82
+      },
+      "calcium": {
+        "mean": 105,
+        "sd": 47
+      },
+      "iron": {
+        "mean": 2.5,
+        "sd": 0.6
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，5～10 月盛產"
+  },
+  {
+    "food_id": "VEG_004",
+    "common_name": "大陸妹",
+    "aliases": [
+      "福山萵苣",
+      "福山A菜",
+      "大陸妹"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LI5"
+    ],
+    "moa_crop_name_hints": [
+      "萵苣菜-油麥菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5300104",
+    "tfnd_part_desc": "生鮮去老葉及根部（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.081,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 13,
+        "sd": 1.8
+      },
+      "protein": {
+        "mean": 1,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.4,
+        "sd": 0.1
+      },
+      "potassium": {
+        "mean": 248,
+        "sd": 11
+      },
+      "calcium": {
+        "mean": 48,
+        "sd": 26
+      },
+      "iron": {
+        "mean": 1,
+        "sd": 0.5
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，11～4 月冬季最脆甜"
+  },
+  {
+    "food_id": "VEG_005",
+    "common_name": "菠菜",
+    "aliases": [
+      "菠薐菜",
+      "波菜",
+      "菠菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LH1",
+      "LH2"
+    ],
+    "moa_crop_name_hints": [
+      "菠菜-圓葉",
+      "菠菜-角葉"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5000101",
+    "tfnd_part_desc": "生鮮去根部及老葉（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.141,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 14,
+        "sd": 2.6
+      },
+      "protein": {
+        "mean": 2.2,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 1.9,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 510,
+        "sd": 55
+      },
+      "calcium": {
+        "mean": 81,
+        "sd": 7
+      },
+      "iron": {
+        "mean": 2.9,
+        "sd": 1.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬春盛產，夏季極少"
+  },
+  {
+    "food_id": "VEG_006",
+    "common_name": "小白菜",
+    "aliases": [
+      "蚵仔白",
+      "小白菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LB1",
+      "LB2"
+    ],
+    "moa_crop_name_hints": [
+      "小白菜-土白菜",
+      "小白菜-蚵仔白"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3200601",
+    "tfnd_part_desc": "生鮮去根部及老葉（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.086,
+    "shelf_life_days": 4,
+    "peak_season_months": [
+      3,
+      4,
+      5,
+      9,
+      10,
+      11
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 14,
+        "sd": 1.9
+      },
+      "protein": {
+        "mean": 1.1,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.3,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 220,
+        "sd": 28
+      },
+      "calcium": {
+        "mean": 106,
+        "sd": 19
+      },
+      "iron": {
+        "mean": 1.3,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，春秋季口感最嫩"
+  },
+  {
+    "food_id": "VEG_007",
+    "common_name": "青江菜",
+    "aliases": [
+      "湯匙菜",
+      "江門白菜",
+      "青梗白菜",
+      "青江菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LD1"
+    ],
+    "moa_crop_name_hints": [
+      "青江白菜-小梗"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3201403",
+    "tfnd_part_desc": "生鮮去根蒂及老葉（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.1,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 15,
+        "sd": 2
+      },
+      "protein": {
+        "mean": 1.3,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.4,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 238,
+        "sd": 30
+      },
+      "calcium": {
+        "mean": 93,
+        "sd": 18
+      },
+      "iron": {
+        "mean": 1.1,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，10～4 月涼季口感佳"
+  },
+  {
+    "food_id": "VEG_008",
+    "common_name": "紅莧菜",
+    "aliases": [
+      "杏菜",
+      "紅杏菜",
+      "紅莧菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LM1"
+    ],
+    "moa_crop_name_hints": [
+      "莧菜-紅莧菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E4800201",
+    "tfnd_part_desc": "生鮮去老梗及根部（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.193,
+    "shelf_life_days": 2,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 24,
+        "sd": 3
+      },
+      "protein": {
+        "mean": 2.6,
+        "sd": 0.5
+      },
+      "fiber": {
+        "mean": 3.1,
+        "sd": 0.6
+      },
+      "potassium": {
+        "mean": 441,
+        "sd": 66
+      },
+      "calcium": {
+        "mean": 150,
+        "sd": 121
+      },
+      "iron": {
+        "mean": 8.5,
+        "sd": 5.7
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "夏季常見耐熱葉菜"
+  },
+  {
+    "food_id": "VEG_009",
+    "common_name": "青花菜",
+    "aliases": [
+      "綠花椰菜",
+      "花椰菜",
+      "青花椰"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FR1"
+    ],
+    "moa_crop_name_hints": [
+      "青花苔"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E5800402",
+    "tfnd_part_desc": "生鮮去粗莖硬皮（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.298,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 28,
+        "sd": 3.2
+      },
+      "protein": {
+        "mean": 3.7,
+        "sd": 0.5
+      },
+      "fiber": {
+        "mean": 3.1,
+        "sd": 0.5
+      },
+      "potassium": {
+        "mean": 339,
+        "sd": 40
+      },
+      "calcium": {
+        "mean": 44,
+        "sd": 8
+      },
+      "iron": {
+        "mean": 0.8,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "涼季花球較緊密"
+  },
+  {
+    "food_id": "VEG_010",
+    "common_name": "白花椰菜",
+    "aliases": [
+      "花菜",
+      "菜花",
+      "白花椰"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FB1",
+      "FB2"
+    ],
+    "moa_crop_name_hints": [
+      "花椰菜-青梗",
+      "花椰菜-白梗"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E5800101",
+    "tfnd_part_desc": "生鮮去葉片及粗梗（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.344,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 23,
+        "sd": 2.5
+      },
+      "protein": {
+        "mean": 1.8,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 2,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 266,
+        "sd": 61
+      },
+      "calcium": {
+        "mean": 21,
+        "sd": 9
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "涼季花球較緊密"
+  },
+  {
+    "food_id": "VEG_011",
+    "common_name": "紅蘿蔔",
+    "aliases": [
+      "胡蘿蔔",
+      "紅菜頭",
+      "紅蘿蔔"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "SB2",
+      "SB1"
+    ],
+    "moa_crop_name_hints": [
+      "胡蘿蔔-清洗",
+      "胡蘿蔔-未洗"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E0200101",
+    "tfnd_part_desc": "生鮮去頭尾及外皮（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.139,
+    "shelf_life_days": 21,
+    "peak_season_months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 37,
+        "sd": 4
+      },
+      "protein": {
+        "mean": 1,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 2.6,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 267,
+        "sd": 69
+      },
+      "calcium": {
+        "mean": 34,
+        "sd": 6
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬季至早春採收"
+  },
+  {
+    "food_id": "VEG_012",
+    "common_name": "白蘿蔔",
+    "aliases": [
+      "菜頭",
+      "蘿蔔",
+      "白蘿蔔"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SA3",
+      "SA6"
+    ],
+    "moa_crop_name_hints": [
+      "蘿蔔-矸仔",
+      "蘿蔔-白玉蘿蔔"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E04001",
+    "tfnd_part_desc": "生鮮去頭尾及外皮（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.09,
+    "shelf_life_days": 14,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 16,
+        "sd": 2
+      },
+      "protein": {
+        "mean": 0.5,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1.1,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 125,
+        "sd": 18
+      },
+      "calcium": {
+        "mean": 24,
+        "sd": 5
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "天冷較甜且不易空心"
+  },
+  {
+    "food_id": "VEG_013",
+    "common_name": "洋蔥",
+    "aliases": [
+      "蔥頭",
+      "洋蔥"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SD1",
+      "SD9"
+    ],
+    "moa_crop_name_hints": [
+      "洋蔥-本產",
+      "洋蔥-進口"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E2400301",
+    "tfnd_part_desc": "黃洋蔥生鮮去膜衣及頭尾（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.063,
+    "shelf_life_days": 30,
+    "peak_season_months": [
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 42,
+        "sd": 4.2
+      },
+      "protein": {
+        "mean": 1.1,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.4,
+        "sd": 1.2
+      },
+      "potassium": {
+        "mean": 157,
+        "sd": 49
+      },
+      "calcium": {
+        "mean": 23,
+        "sd": 4
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "恆春落山風洋蔥約 3～4 月最盛"
+  },
+  {
+    "food_id": "VEG_014",
+    "common_name": "小黃瓜",
+    "aliases": [
+      "花胡瓜",
+      "小刺瓜",
+      "小黃瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FD1"
+    ],
+    "moa_crop_name_hints": [
+      "花胡瓜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E6400201",
+    "tfnd_part_desc": "生鮮去蒂頭（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.026,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 13,
+        "sd": 1.5
+      },
+      "protein": {
+        "mean": 0.8,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 0.9,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 220,
+        "sd": 20
+      },
+      "calcium": {
+        "mean": 16,
+        "sd": 3
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，4～10 月盛產"
+  },
+  {
+    "food_id": "VEG_015",
+    "common_name": "牛番茄",
+    "aliases": [
+      "大番茄",
+      "番茄",
+      "牛番茄"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FJ3"
+    ],
+    "moa_crop_name_hints": [
+      "番茄-牛番茄"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7400101",
+    "tfnd_part_desc": "生鮮去蒂頭（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.014,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 19,
+        "sd": 2.2
+      },
+      "protein": {
+        "mean": 0.7,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1,
+        "sd": 0.1
+      },
+      "potassium": {
+        "mean": 227,
+        "sd": 21
+      },
+      "calcium": {
+        "mean": 7,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬春平地為主、夏秋移往高冷產區"
+  },
+  {
+    "food_id": "VEG_016",
+    "common_name": "金針菇",
+    "aliases": [
+      "明天見",
+      "金菇",
+      "金針菇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "ME1"
+    ],
+    "moa_crop_name_hints": [
+      "金絲菇-金針菇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G1600101",
+    "tfnd_part_desc": "TFND 基準已去基部；市售未切根包裝實務約有 10% 切根損耗",
+    "waste_rate": 0,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 33,
+        "sd": 3.5
+      },
+      "protein": {
+        "mean": 2.6,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 2.3,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 385,
+        "sd": 34
+      },
+      "calcium": {
+        "mean": 1,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 1.1,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_017",
+    "common_name": "鴻喜菇",
+    "aliases": [
+      "靈芝菇",
+      "雪白菇",
+      "鴻喜菇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "MK1"
+    ],
+    "moa_crop_name_hints": [
+      "鴻喜菇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G1900101",
+    "tfnd_part_desc": "生鮮去基部木屑（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.105,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 26,
+        "sd": 3
+      },
+      "protein": {
+        "mean": 2.9,
+        "sd": 0.6
+      },
+      "fiber": {
+        "mean": 2.2,
+        "sd": 0.5
+      },
+      "potassium": {
+        "mean": 345,
+        "sd": 40
+      },
+      "calcium": {
+        "mean": 2,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.5,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_018",
+    "common_name": "毛豆",
+    "aliases": [
+      "枝豆",
+      "毛豆仁",
+      "毛豆"
+    ],
+    "hpa_category": "PROTEIN_BEAN",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FQ1"
+    ],
+    "moa_crop_name_hints": [
+      "毛豆-豆莢"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "H1100201",
+    "tfnd_part_desc": "生鮮帶莢去豆莢取豆仁（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.531,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 126,
+        "sd": 11
+      },
+      "protein": {
+        "mean": 11.6,
+        "sd": 1.4
+      },
+      "fiber": {
+        "mean": 5.3,
+        "sd": 0.7
+      },
+      "potassium": {
+        "mean": 571,
+        "sd": 65
+      },
+      "calcium": {
+        "mean": 74,
+        "sd": 10
+      },
+      "iron": {
+        "mean": 4,
+        "sd": 0.6
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "台灣一年有春、秋兩大主產季"
+  },
+  {
+    "food_id": "VEG_019",
+    "common_name": "甜玉米",
+    "aliases": [
+      "玉米",
+      "黃金玉米",
+      "甜玉米"
+    ],
+    "hpa_category": "STARCH_GRAIN",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FY6",
+      "FY2"
+    ],
+    "moa_crop_name_hints": [
+      "玉米-甜軟殼",
+      "玉米-甜硬殼"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "A0400301",
+    "tfnd_part_desc": "生鮮去苞葉及穗軸（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.387,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 107,
+        "sd": 9.5
+      },
+      "protein": {
+        "mean": 3.3,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 4.7,
+        "sd": 1
+      },
+      "potassium": {
+        "mean": 270,
+        "sd": 32
+      },
+      "calcium": {
+        "mean": 3,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.5,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，秋冬溫差大甜度較高"
+  },
+  {
+    "food_id": "VEG_020",
+    "common_name": "南瓜",
+    "aliases": [
+      "金瓜",
+      "栗子南瓜",
+      "南瓜"
+    ],
+    "hpa_category": "STARCH_GRAIN",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FT1",
+      "FT11",
+      "FT2"
+    ],
+    "moa_crop_name_hints": [
+      "南瓜-木瓜形",
+      "南瓜-木瓜型 阿成",
+      "南瓜-圓形"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E63001",
+    "tfnd_part_desc": "生鮮去皮及籽（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.269,
+    "shelf_life_days": 30,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 69,
+        "sd": 7.5
+      },
+      "protein": {
+        "mean": 1.9,
+        "sd": 1.4
+      },
+      "fiber": {
+        "mean": 2.5,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 426,
+        "sd": 81
+      },
+      "calcium": {
+        "mean": 14,
+        "sd": 5
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "耐儲藏全年可見，4～10 月為主"
+  },
+  {
+    "food_id": "VEG_021",
+    "common_name": "油菜",
+    "aliases": [
+      "油菜花",
+      "蕓苔",
+      "油菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LN1"
+    ],
+    "moa_crop_name_hints": [
+      "油菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3201101",
+    "tfnd_part_desc": "樣品狀態:生,去根部; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.103,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 10,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.3,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.5,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 444,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 112,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 1.3,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬季農田休耕綠肥兼蔬菜"
+  },
+  {
+    "food_id": "VEG_022",
+    "common_name": "芥藍菜",
+    "aliases": [
+      "格藍菜",
+      "芥蘭菜",
+      "芥藍菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LK2"
+    ],
+    "moa_crop_name_hints": [
+      "芥藍菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3900101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去粗莖,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.164,
+    "shelf_life_days": 4,
+    "peak_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 16,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.7,
+        "sd": 0.7
+      },
+      "fiber": {
+        "mean": 1.9,
+        "sd": 0.1
+      },
+      "potassium": {
+        "mean": 292,
+        "sd": 61
+      },
+      "calcium": {
+        "mean": 181,
+        "sd": 50
+      },
+      "iron": {
+        "mean": 1.4,
+        "sd": 0.4
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，10～4 月天涼較無苦味"
+  },
+  {
+    "food_id": "VEG_023",
+    "common_name": "A菜",
+    "aliases": [
+      "本島萵苣",
+      "萵仔菜",
+      "妹仔菜",
+      "A菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LI3",
+      "LI4"
+    ],
+    "moa_crop_name_hints": [
+      "萵苣菜-本島圓葉",
+      "萵苣菜-本島尖葉"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5300204",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.136,
+    "shelf_life_days": 4,
+    "peak_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 20,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.4,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.7,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 166,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 52,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 1.2,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，10～4 月涼季品質較佳"
+  },
+  {
+    "food_id": "VEG_024",
+    "common_name": "美生菜",
+    "aliases": [
+      "結球萵苣",
+      "包心萵苣",
+      "西生菜",
+      "美生菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LI2"
+    ],
+    "moa_crop_name_hints": [
+      "萵苣菜-結球萵"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5300601",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 樣品未列廢棄率，預設 0 計算）",
+    "waste_rate": 0,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 12,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.7,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 0.9,
+        "sd": 0.6
+      },
+      "potassium": {
+        "mean": 145,
+        "sd": 41
+      },
+      "calcium": {
+        "mean": 18,
+        "sd": 6
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "涼季較易結球"
+  },
+  {
+    "food_id": "VEG_025",
+    "common_name": "大白菜",
+    "aliases": [
+      "包心白菜",
+      "山東白菜",
+      "結球白菜",
+      "大白菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LC1",
+      "LC3"
+    ],
+    "moa_crop_name_hints": [
+      "包心白-包白",
+      "包心白-包頭蓮"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3300104",
+    "tfnd_part_desc": "樣品狀態:生,結球白菜,橢圓形; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.077,
+    "shelf_life_days": 14,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 12,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.2,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1,
+        "sd": 0.1
+      },
+      "potassium": {
+        "mean": 171,
+        "sd": 20
+      },
+      "calcium": {
+        "mean": 51,
+        "sd": 8
+      },
+      "iron": {
+        "mean": 0.5,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "結球需低溫，冬季最甜"
+  },
+  {
+    "food_id": "VEG_026",
+    "common_name": "娃娃菜",
+    "aliases": [
+      "翡翠娃娃菜",
+      "抱子芥菜",
+      "娃娃菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "LJ5"
+    ],
+    "moa_crop_name_hints": [
+      "芥菜-翡翠娃娃菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3800501",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去粗梗,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.216,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 17,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.1,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.8,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 261,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 29,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "涼季盛產，冬季最脆嫩"
+  },
+  {
+    "food_id": "VEG_027",
+    "common_name": "茼蒿",
+    "aliases": [
+      "打某菜",
+      "春菊",
+      "茼蒿菜",
+      "茼蒿"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LL1"
+    ],
+    "moa_crop_name_hints": [
+      "茼蒿"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E4600101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.155,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 13,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.7,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 1.6,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 362,
+        "sd": 62
+      },
+      "calcium": {
+        "mean": 46,
+        "sd": 6
+      },
+      "iron": {
+        "mean": 1.5,
+        "sd": 1.7
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬季盛產，夏季幾乎無產"
+  },
+  {
+    "food_id": "VEG_028",
+    "common_name": "紅鳳菜",
+    "aliases": [
+      "紅菜",
+      "紫背天葵",
+      "紅鳳菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LQ1"
+    ],
+    "moa_crop_name_hints": [
+      "紅鳳菜-紅鳳菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3400201",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去粗莖,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.466,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 18,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.1,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 2.6,
+        "sd": 0.7
+      },
+      "potassium": {
+        "mean": 312,
+        "sd": 74
+      },
+      "calcium": {
+        "mean": 122,
+        "sd": 29
+      },
+      "iron": {
+        "mean": 6,
+        "sd": 2.6
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "冬末至春季最鮮嫩"
+  },
+  {
+    "food_id": "VEG_029",
+    "common_name": "水蓮",
+    "aliases": [
+      "野蓮",
+      "龍骨瓣莕菜",
+      "水蓮菜",
+      "水蓮"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LT3"
+    ],
+    "moa_crop_name_hints": [
+      "海菜-水蓮"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E9500101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去根部,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.144,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 14,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.1,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.9,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 229,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 26,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 3.7,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "高雄美濃主產，全年穩定供應"
+  },
+  {
+    "food_id": "VEG_030",
+    "common_name": "皇宮菜",
+    "aliases": [
+      "落葵",
+      "胭脂菜",
+      "皇宮菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LE1",
+      "LE2"
+    ],
+    "moa_crop_name_hints": [
+      "皇宮菜-小葉",
+      "皇宮菜-大葉"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E5200101",
+    "tfnd_part_desc": "樣品狀態:生,白落葵; 前處理描述:混合均勻打碎（TFND InfoId=20 樣品未列廢棄率，預設 0 計算）",
+    "waste_rate": 0,
+    "shelf_life_days": 3,
+    "peak_season_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 29,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.7,
+        "sd": 0.6
+      },
+      "fiber": {
+        "mean": 2.3,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 243,
+        "sd": 66
+      },
+      "calcium": {
+        "mean": 122,
+        "sd": 65
+      },
+      "iron": {
+        "mean": 1.8,
+        "sd": 1.4
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "耐高溫，5～10 月盛產"
+  },
+  {
+    "food_id": "VEG_031",
+    "common_name": "絲瓜",
+    "aliases": [
+      "菜瓜",
+      "水瓜",
+      "絲瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FF1"
+    ],
+    "moa_crop_name_hints": [
+      "絲瓜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E6800101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去皮,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.186,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 17,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.1,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 117,
+        "sd": 50
+      },
+      "calcium": {
+        "mean": 10,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "夏秋盛產"
+  },
+  {
+    "food_id": "VEG_032",
+    "common_name": "苦瓜",
+    "aliases": [
+      "白玉苦瓜",
+      "白大米苦瓜",
+      "涼瓜",
+      "苦瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FG1",
+      "FG4"
+    ],
+    "moa_crop_name_hints": [
+      "苦瓜-白大米",
+      "苦瓜-翠綠"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E6500101",
+    "tfnd_part_desc": "樣品狀態:生,白苦瓜; 前處理描述:去蒂及囊籽,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.117,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 14,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.9,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 2.8,
+        "sd": 1.1
+      },
+      "potassium": {
+        "mean": 207,
+        "sd": 35
+      },
+      "calcium": {
+        "mean": 20,
+        "sd": 5
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，5～10 月盛產"
+  },
+  {
+    "food_id": "VEG_033",
+    "common_name": "大黃瓜",
+    "aliases": [
+      "刺瓜",
+      "胡瓜",
+      "大黃瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FC1"
+    ],
+    "moa_crop_name_hints": [
+      "胡瓜-黑刺"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E6400101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去皮及籽,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.235,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 13,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.7,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 0.5,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 116,
+        "sd": 29
+      },
+      "calcium": {
+        "mean": 15,
+        "sd": 3
+      },
+      "iron": {
+        "mean": 1.3,
+        "sd": 1.9
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "夏秋盛產瓜果"
+  },
+  {
+    "food_id": "VEG_034",
+    "common_name": "冬瓜",
+    "aliases": [
+      "白瓜",
+      "東瓜",
+      "冬瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FE1"
+    ],
+    "moa_crop_name_hints": [
+      "冬瓜-白皮"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E6200101",
+    "tfnd_part_desc": "樣品狀態:生,大果; 前處理描述:去皮,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.114,
+    "shelf_life_days": 21,
+    "peak_season_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 11,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.4,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1.1,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 122,
+        "sd": 3
+      },
+      "calcium": {
+        "mean": 7,
+        "sd": 2
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，5～10 月盛產"
+  },
+  {
+    "food_id": "VEG_035",
+    "common_name": "茄子",
+    "aliases": [
+      "麻荸茄",
+      "長茄",
+      "紅皮菜",
+      "茄子"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FI2",
+      "FI1"
+    ],
+    "moa_crop_name_hints": [
+      "茄子-麻荸茄",
+      "茄子-胭脂茄"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7300101",
+    "tfnd_part_desc": "樣品狀態:生,長茄; 前處理描述:去蒂,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.109,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 20,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.2,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 2.7,
+        "sd": 1.3
+      },
+      "potassium": {
+        "mean": 221,
+        "sd": 20
+      },
+      "calcium": {
+        "mean": 16,
+        "sd": 5
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "4～11 月盛產，冬季南部仍有產出"
+  },
+  {
+    "food_id": "VEG_036",
+    "common_name": "青椒",
+    "aliases": [
+      "青甜椒",
+      "燈籠椒",
+      "青椒"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FK5"
+    ],
+    "moa_crop_name_hints": [
+      "甜椒-青椒"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7500101",
+    "tfnd_part_desc": "樣品狀態:生,青椒; 前處理描述:去蒂及籽,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.17,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 19,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.8,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 2.1,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 144,
+        "sd": 19
+      },
+      "calcium": {
+        "mean": 10,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.5,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "平地 11～5 月、高山 6～10 月輪作"
+  },
+  {
+    "food_id": "VEG_037",
+    "common_name": "彩椒",
+    "aliases": [
+      "甜椒",
+      "紅黃甜椒",
+      "彩椒"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FK41",
+      "FK42"
+    ],
+    "moa_crop_name_hints": [
+      "甜椒-彩色種 紅色",
+      "甜椒-彩色種 黃色"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7500202",
+    "tfnd_part_desc": "樣品狀態:生,彩椒; 前處理描述:去蒂及籽,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.128,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 30,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.1,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.9,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 290,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 9,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.5,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "平地 11～5 月、高山 6～10 月輪作"
+  },
+  {
+    "food_id": "VEG_038",
+    "common_name": "四季豆",
+    "aliases": [
+      "敏豆",
+      "敏豆莢",
+      "四季豆"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FN1",
+      "FN3"
+    ],
+    "moa_crop_name_hints": [
+      "敏豆-白豆",
+      "敏豆-粉豆"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "H1000201",
+    "tfnd_part_desc": "樣品狀態:生,圓莢; 前處理描述:去蒂頭,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.056,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 26,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.7,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 2,
+        "sd": 0.6
+      },
+      "potassium": {
+        "mean": 193,
+        "sd": 6
+      },
+      "calcium": {
+        "mean": 40,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "11～5 月平地盛產，夏季移至中海拔"
+  },
+  {
+    "food_id": "VEG_039",
+    "common_name": "秋葵",
+    "aliases": [
+      "黃秋葵",
+      "羊角豆",
+      "秋葵"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FA1"
+    ],
+    "moa_crop_name_hints": [
+      "黃秋葵"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7600101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去蒂,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.106,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 28,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.1,
+        "sd": 0.5
+      },
+      "fiber": {
+        "mean": 3.7,
+        "sd": 0.5
+      },
+      "potassium": {
+        "mean": 203,
+        "sd": 24
+      },
+      "calcium": {
+        "mean": 94,
+        "sd": 14
+      },
+      "iron": {
+        "mean": 0.7,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "夏秋盛產"
+  },
+  {
+    "food_id": "VEG_040",
+    "common_name": "玉米筍",
+    "aliases": [
+      "珍珠筍",
+      "番麥筍",
+      "玉米筍"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FY41"
+    ],
+    "moa_crop_name_hints": [
+      "玉米-玉米筍 帶殼"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E1300201",
+    "tfnd_part_desc": "TFND E1300201 營養值為去殼可食部基準；批發端對應帶殼玉米筍（FY41），以 65% 去苞葉及玉米鬚廢棄率換算（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.65,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 29,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.8,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 2.1,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 219,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 9,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "台灣中南部全年栽培，秋冬至春季品質穩定"
+  },
+  {
+    "food_id": "VEG_041",
+    "common_name": "青蔥",
+    "aliases": [
+      "北蔥",
+      "粉蔥",
+      "蔥",
+      "青蔥"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "SE2",
+      "SE6"
+    ],
+    "moa_crop_name_hints": [
+      "青蔥-北蔥",
+      "青蔥-粉蔥"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E2300104",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去根部及葉尾與外葉,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.205,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 23,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.6,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 2.2,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 114,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 47,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，11～4 月品質最佳"
+  },
+  {
+    "food_id": "VEG_042",
+    "common_name": "韭菜",
+    "aliases": [
+      "韭菜白頭",
+      "韭菜青頭",
+      "韭菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "SF1",
+      "SF4"
+    ],
+    "moa_crop_name_hints": [
+      "韭菜-白頭",
+      "韭菜-青頭"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E2600201",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去腐葉,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.032,
+    "shelf_life_days": 4,
+    "peak_season_months": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 18,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.9,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 2.4,
+        "sd": 0.4
+      },
+      "potassium": {
+        "mean": 312,
+        "sd": 63
+      },
+      "calcium": {
+        "mean": 56,
+        "sd": 9
+      },
+      "iron": {
+        "mean": 1.4,
+        "sd": 0.5
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年供應，2～5 月春韭最鮮嫩"
+  },
+  {
+    "food_id": "VEG_043",
+    "common_name": "芹菜",
+    "aliases": [
+      "白梗芹菜",
+      "台灣芹菜",
+      "芹菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LG2",
+      "LG5"
+    ],
+    "moa_crop_name_hints": [
+      "芹菜-白梗",
+      "芹菜-芹菜管"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E3700202",
+    "tfnd_part_desc": "樣品狀態:生,本地種; 前處理描述:去根部及葉,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.419,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 15,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.8,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1.6,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 306,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 81,
+        "sd": 21
+      },
+      "iron": {
+        "mean": 1.1,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "怕熱，秋冬春盛產"
+  },
+  {
+    "food_id": "VEG_044",
+    "common_name": "蒜頭",
+    "aliases": [
+      "大蒜",
+      "蒜球",
+      "蒜頭"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SG5"
+    ],
+    "moa_crop_name_hints": [
+      "大蒜-蒜頭"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E2100101",
+    "tfnd_part_desc": "樣品狀態:乾貨; 前處理描述:去外膜,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.164,
+    "shelf_life_days": 60,
+    "peak_season_months": [
+      3,
+      4,
+      5
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 115,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 6.7,
+        "sd": 0.9
+      },
+      "fiber": {
+        "mean": 4.2,
+        "sd": 0.7
+      },
+      "potassium": {
+        "mean": 423,
+        "sd": 27
+      },
+      "calcium": {
+        "mean": 11,
+        "sd": 2
+      },
+      "iron": {
+        "mean": 1.1,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "3～5 月採收，乾燥後可全年供應"
+  },
+  {
+    "food_id": "VEG_045",
+    "common_name": "茭白筍",
+    "aliases": [
+      "美人腿",
+      "水筍",
+      "茭白筍"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SQ1"
+    ],
+    "moa_crop_name_hints": [
+      "茭白筍-帶殼"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E1300101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去殼,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.27,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 16,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.3,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 2.1,
+        "sd": 0.1
+      },
+      "potassium": {
+        "mean": 219,
+        "sd": 37
+      },
+      "calcium": {
+        "mean": 3,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.4,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "5～10 月主產，南投埔里照燈可全年產出"
+  },
+  {
+    "food_id": "VEG_046",
+    "common_name": "馬鈴薯",
+    "aliases": [
+      "洋芋",
+      "荷蘭薯",
+      "馬鈴薯"
+    ],
+    "hpa_category": "STARCH_GRAIN",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SC1"
+    ],
+    "moa_crop_name_hints": [
+      "馬鈴薯-本產"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "B0700201",
+    "tfnd_part_desc": "樣品狀態:生,黃皮種; 前處理描述:去皮,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.098,
+    "shelf_life_days": 30,
+    "peak_season_months": [
+      12,
+      1,
+      2,
+      3
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 74,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.6,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 1.3,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 386,
+        "sd": 121
+      },
+      "calcium": {
+        "mean": 4,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "台灣本土產季集中在冬春"
+  },
+  {
+    "food_id": "VEG_047",
+    "common_name": "杏鮑菇",
+    "aliases": [
+      "帝王菇",
+      "杏鮑菇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "MJ1"
+    ],
+    "moa_crop_name_hints": [
+      "杏鮑菇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G1300202",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0,
+    "shelf_life_days": 10,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 35,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.5,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 2.9,
+        "sd": 0.7
+      },
+      "potassium": {
+        "mean": 275,
+        "sd": 20
+      },
+      "calcium": {
+        "mean": 1,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.1,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_048",
+    "common_name": "鮮香菇",
+    "aliases": [
+      "香菇",
+      "濕香菇",
+      "鮮香菇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "MD1"
+    ],
+    "moa_crop_name_hints": [
+      "濕香菇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G0800101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 31,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 3,
+        "sd": 0.4
+      },
+      "fiber": {
+        "mean": 3.5,
+        "sd": 1
+      },
+      "potassium": {
+        "mean": 243,
+        "sd": 26
+      },
+      "calcium": {
+        "mean": 3,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.3,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_049",
+    "common_name": "秀珍菇",
+    "aliases": [
+      "平菇",
+      "袖珍菇",
+      "蠔菇",
+      "秀珍菇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "MI1"
+    ],
+    "moa_crop_name_hints": [
+      "秀珍菇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G1200101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 25,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 3.3,
+        "sd": 0.9
+      },
+      "fiber": {
+        "mean": 1.3,
+        "sd": 1
+      },
+      "potassium": {
+        "mean": 248,
+        "sd": 89
+      },
+      "calcium": {
+        "mean": 1,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_050",
+    "common_name": "黑木耳",
+    "aliases": [
+      "濕木耳",
+      "木耳",
+      "黑木耳"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "MC1"
+    ],
+    "moa_crop_name_hints": [
+      "濕木耳"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.2,
+      1.4
+    ],
+    "tfnd_sample_id": "G0100101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 24,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.9,
+        "sd": 0.6
+      },
+      "fiber": {
+        "mean": 7.4,
+        "sd": 1.3
+      },
+      "potassium": {
+        "mean": 56,
+        "sd": 16
+      },
+      "calcium": {
+        "mean": 27,
+        "sd": 4
+      },
+      "iron": {
+        "mean": 0.8,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    },
+    "season_note": "全年環控栽培，價格相對穩定"
+  },
+  {
+    "food_id": "VEG_051",
+    "common_name": "櫛瓜",
+    "aliases": [
+      "夏南瓜",
+      "青如意",
+      "黃如意",
+      "節瓜",
+      "櫛瓜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FT5",
+      "FT3"
+    ],
+    "moa_crop_name_hints": [
+      "南瓜-青如意",
+      "南瓜-黃如意"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7100201",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去頭尾,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.056,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3,
+      4
+    ],
+    "season_note": "台灣平地以涼季為主，夏季多在高山",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 11,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.2,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 0.9,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 417,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 19,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.8,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_052",
+    "common_name": "扁蒲",
+    "aliases": [
+      "瓠瓜",
+      "蒲仔",
+      "匏仔",
+      "花蒲",
+      "扁蒲"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FH3",
+      "FH1"
+    ],
+    "moa_crop_name_hints": [
+      "扁蒲-花蒲",
+      "扁蒲-長形"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E7000101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去皮,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.194,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "season_note": "春末至秋初盛產",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 16,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.5,
+        "sd": 0.1
+      },
+      "fiber": {
+        "mean": 1.3,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 111,
+        "sd": 30
+      },
+      "calcium": {
+        "mean": 17,
+        "sd": 1
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_053",
+    "common_name": "龍鬚菜",
+    "aliases": [
+      "佛手瓜苗",
+      "隼人瓜苗",
+      "龍鬚菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FU2"
+    ],
+    "moa_crop_name_hints": [
+      "隼人瓜-瓜苗"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E4700101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.221,
+    "shelf_life_days": 4,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "season_note": "全年供應，4～10 月夏秋產量最大",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 19,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 3.3,
+        "sd": 0.2
+      },
+      "fiber": {
+        "mean": 2.3,
+        "sd": 0.3
+      },
+      "potassium": {
+        "mean": 220,
+        "sd": 31
+      },
+      "calcium": {
+        "mean": 43,
+        "sd": 12
+      },
+      "iron": {
+        "mean": 1.4,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_054",
+    "common_name": "山蘇",
+    "aliases": [
+      "山蘇菜",
+      "鳥巢蕨",
+      "山蘇花",
+      "山蘇"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LX2"
+    ],
+    "moa_crop_name_hints": [
+      "蕨菜-山蘇"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E8700101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 樣品未列廢棄率，預設 0 計算）",
+    "waste_rate": 0,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      3,
+      4,
+      5
+    ],
+    "season_note": "全年供應，3～5 月春芽口感最佳",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 20,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 3,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 3.3,
+        "sd": 0.2
+      },
+      "potassium": {
+        "mean": 350,
+        "sd": 24
+      },
+      "calcium": {
+        "mean": 47,
+        "sd": 5
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0.3
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_055",
+    "common_name": "韭菜花",
+    "aliases": [
+      "韭花",
+      "花韭菜",
+      "韭菜苔",
+      "韭菜花"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "SF3"
+    ],
+    "moa_crop_name_hints": [
+      "韭菜-韭菜花"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E2600101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.128,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "season_note": "春末至夏秋盛產",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 24,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.8,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 2.5,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 285,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 25,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 0.6,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_056",
+    "common_name": "菜豆",
+    "aliases": [
+      "長豇豆",
+      "長豆",
+      "豆角",
+      "菜豆"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "FM2",
+      "FM1"
+    ],
+    "moa_crop_name_hints": [
+      "菜豆-青色",
+      "菜豆-白色"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "H0800101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去蒂頭及尾端,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.046,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "season_note": "喜熱，春末一路產到秋季",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 30,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 2.4,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 2.3,
+        "sd": 1.2
+      },
+      "potassium": {
+        "mean": 171,
+        "sd": 27
+      },
+      "calcium": {
+        "mean": 35,
+        "sd": 15
+      },
+      "iron": {
+        "mean": 0.7,
+        "sd": 0.2
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_057",
+    "common_name": "芥菜",
+    "aliases": [
+      "長年菜",
+      "刈菜",
+      "大菜",
+      "芥菜"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "LJ3",
+      "LJ4"
+    ],
+    "moa_crop_name_hints": [
+      "芥菜-大芥菜",
+      "芥菜-小芥菜"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.9,
+      2.2
+    ],
+    "tfnd_sample_id": "E3800201",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去粗根,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.04,
+    "shelf_life_days": 7,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "season_note": "冬季過年應景蔬菜",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 16,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 0.8,
+        "sd": 0
+      },
+      "fiber": {
+        "mean": 1.6,
+        "sd": 0
+      },
+      "potassium": {
+        "mean": 180,
+        "sd": 0
+      },
+      "calcium": {
+        "mean": 98,
+        "sd": 0
+      },
+      "iron": {
+        "mean": 1.4,
+        "sd": 0
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_058",
+    "common_name": "球莖甘藍",
+    "aliases": [
+      "大頭菜",
+      "結頭菜",
+      "芥頭",
+      "球莖甘藍"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": false,
+    "moa_crop_codes": [
+      "SW1"
+    ],
+    "moa_crop_name_hints": [
+      "球莖甘藍"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E0900101",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去皮,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.274,
+    "shelf_life_days": 14,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "season_note": "典型冬季蔬菜",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 18,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.6,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 0.9,
+        "sd": 0.6
+      },
+      "potassium": {
+        "mean": 260,
+        "sd": 21
+      },
+      "calcium": {
+        "mean": 23,
+        "sd": 4
+      },
+      "iron": {
+        "mean": 0.2,
+        "sd": 0.1
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_059",
+    "common_name": "甜豌豆",
+    "aliases": [
+      "甜豆",
+      "甜豌豆",
+      "豌豆莢"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "FL6"
+    ],
+    "moa_crop_name_hints": [
+      "豌豆-甜豌豆"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "H1200401",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去蒂頭,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.068,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "season_note": "涼季盛產",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 37,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 3,
+        "sd": 0.3
+      },
+      "fiber": {
+        "mean": 2.7,
+        "sd": 0.8
+      },
+      "potassium": {
+        "mean": 173,
+        "sd": 28
+      },
+      "calcium": {
+        "mean": 46,
+        "sd": 6
+      },
+      "iron": {
+        "mean": 2.1,
+        "sd": 3.6
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  },
+  {
+    "food_id": "VEG_060",
+    "common_name": "蘆筍",
+    "aliases": [
+      "綠蘆筍",
+      "蘆筍"
+    ],
+    "hpa_category": "VEGETABLE",
+    "is_dark_green": true,
+    "moa_crop_codes": [
+      "SV2"
+    ],
+    "moa_crop_name_hints": [
+      "蘆筍-綠蘆筍"
+    ],
+    "moa_unit_type": "KG",
+    "retail_markup_range": [
+      1.6,
+      1.9
+    ],
+    "tfnd_sample_id": "E1700201",
+    "tfnd_part_desc": "樣品狀態:生; 前處理描述:去粗皮及粗莖,混合均勻打碎（TFND InfoId=20 修正熱量核對基準）",
+    "waste_rate": 0.247,
+    "shelf_life_days": 5,
+    "peak_season_months": [
+      4,
+      5,
+      6,
+      8,
+      9,
+      10
+    ],
+    "season_note": "4～6 月及 8～10 月產量最豐",
+    "data_status": "VERIFIED_TFND_INFOID20",
+    "nutrients_per_100g": {
+      "kcal": {
+        "mean": 20,
+        "sd": 0
+      },
+      "protein": {
+        "mean": 1.3,
+        "sd": 1
+      },
+      "fiber": {
+        "mean": 1.4,
+        "sd": 0.5
+      },
+      "potassium": {
+        "mean": 220,
+        "sd": 55
+      },
+      "calcium": {
+        "mean": 15,
+        "sd": 6
+      },
+      "iron": {
+        "mean": 1,
+        "sd": 0.8
+      }
+    },
+    "v1_1_optional": {
+      "default_buy_units": [],
+      "shrinkage_ratio": null
+    }
+  }
+]

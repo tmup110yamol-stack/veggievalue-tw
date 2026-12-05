@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js & TypeScript build outputs
+.next/
+out/
+*.tsbuildinfo
+
+# Playwright, test & audit artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+artifacts/
+
+# Environment & local temp files
+.env
+.env*.local
+*.log
+tmp*
+output.txt
+.DS_Store
+Thumbs.db
