@@ -1,35 +1,30 @@
 {
   "snapshot_date": "2026-12-04",
-  "generated_at": "2026-12-05T11:54:43.441Z",
+  "generated_at": "2026-12-05T23:14:36.422Z",
   "source_mode": "LIVE",
   "parse_log": {
-    "total_raw_records": 3604,
-    "accepted_records": 3586,
+    "total_raw_records": 2835,
+    "accepted_records": 2822,
     "deduplicated_count": 0,
     "skipped_missing_fields": 0,
     "skipped_non_kg": 0,
     "skipped_non_positive": 0,
-    "skipped_outliers": 18,
-    "fallback_market_count": 112,
+    "skipped_outliers": 13,
+    "fallback_market_count": 109,
     "notes": [
-      "Excluded outlier: SD1 @ 台中市(400) 2026-12-02 price=5 (median=21.1)",
-      "Excluded outlier: SD9 @ 鳳山區(830) 2026-12-02 price=4.5 (median=25.2)",
-      "Excluded outlier: SD9 @ 鳳山區(830) 2026-12-01 price=3.6 (median=25.2)",
+      "Excluded outlier: SD1 @ 台中市(400) 2026-12-02 price=5 (median=20.7)",
+      "Excluded outlier: SD9 @ 鳳山區(830) 2026-12-02 price=4.5 (median=25.1)",
+      "Excluded outlier: SD9 @ 鳳山區(830) 2026-12-01 price=3.6 (median=25.1)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-04 price=22.9 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-02 price=22.5 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-01 price=24.6 (median=100.0)",
-      "Excluded outlier: MK1 @ 桃農(338) 2026-11-29 price=21.6 (median=100.0)",
-      "Excluded outlier: FQ1 @ 高雄市(800) 2026-12-04 price=8 (median=62.4)",
-      "Excluded outlier: FN3 @ 台北二(104) 2026-12-01 price=10 (median=52.8)",
+      "Excluded outlier: FQ1 @ 高雄市(800) 2026-12-04 price=8 (median=61.7)",
+      "Excluded outlier: FN3 @ 台北二(104) 2026-12-01 price=10 (median=55.0)",
       "Excluded outlier: SF1 @ 屏東市(900) 2026-12-02 price=15.7 (median=63.8)",
       "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-02 price=10.9 (median=65.9)",
       "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-01 price=10.9 (median=65.9)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-11-29 price=10.9 (median=65.9)",
-      "Excluded outlier: MC1 @ 屏東市(900) 2026-12-01 price=18.3 (median=85.4)",
-      "Excluded outlier: FT5 @ 豐原區(420) 2026-11-29 price=10 (median=44.9)",
-      "Excluded outlier: FU2 @ 屏東市(900) 2026-12-04 price=12 (median=85.3)",
-      "Excluded outlier: FU2 @ 屏東市(900) 2026-11-29 price=15 (median=85.3)",
-      "Excluded outlier: SF3 @ 屏東市(900) 2026-11-29 price=23.9 (median=130.7)"
+      "Excluded outlier: MC1 @ 屏東市(900) 2026-12-01 price=18.3 (median=84.9)",
+      "Excluded outlier: FU2 @ 屏東市(900) 2026-12-04 price=12 (median=82.1)"
     ]
   },
   "prices": {
@@ -3699,8 +3694,8 @@
     "VEG_020": {
       "food_id": "VEG_020",
       "common_name": "南瓜",
-      "wholesale_avg_per_kg": 17.4,
-      "market_count": 14,
+      "wholesale_avg_per_kg": 17.58,
+      "market_count": 13,
       "latest_trading_date": "2026-12-04",
       "has_fallback_market": true,
       "markets": [
@@ -3765,20 +3760,6 @@
           "mid_price_per_kg": 13.12,
           "volume_kg": 3186,
           "is_fallback": false
-        },
-        {
-          "market_code": "260",
-          "market_name": "宜蘭市",
-          "crop_code": "FT11",
-          "crop_name": "南瓜-木瓜型 阿成",
-          "merged_crop_codes": [
-            "FT11"
-          ],
-          "trading_date": "2026-11-29",
-          "avg_price_per_kg": 15,
-          "mid_price_per_kg": 15,
-          "volume_kg": 3450,
-          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -4910,10 +4891,10 @@
     "VEG_026": {
       "food_id": "VEG_026",
       "common_name": "娃娃菜",
-      "wholesale_avg_per_kg": 68.3,
-      "market_count": 10,
+      "wholesale_avg_per_kg": 70.34,
+      "market_count": 9,
       "latest_trading_date": "2026-12-04",
-      "has_fallback_market": true,
+      "has_fallback_market": false,
       "markets": [
         {
           "market_code": "104",
@@ -4998,20 +4979,6 @@
           "mid_price_per_kg": 72.8,
           "volume_kg": 857,
           "is_fallback": false
-        },
-        {
-          "market_code": "420",
-          "market_name": "豐原區",
-          "crop_code": "LJ5",
-          "crop_name": "芥菜-翡翠娃娃菜",
-          "merged_crop_codes": [
-            "LJ5"
-          ],
-          "trading_date": "2026-11-29",
-          "avg_price_per_kg": 50,
-          "mid_price_per_kg": 50,
-          "volume_kg": 100,
-          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -9373,8 +9340,8 @@
     "VEG_051": {
       "food_id": "VEG_051",
       "common_name": "櫛瓜",
-      "wholesale_avg_per_kg": 41.57,
-      "market_count": 13,
+      "wholesale_avg_per_kg": 41.7,
+      "market_count": 12,
       "latest_trading_date": "2026-12-04",
       "has_fallback_market": true,
       "markets": [
@@ -9437,20 +9404,6 @@
           "mid_price_per_kg": 43,
           "volume_kg": 2783,
           "is_fallback": false
-        },
-        {
-          "market_code": "260",
-          "market_name": "宜蘭市",
-          "crop_code": "FT5",
-          "crop_name": "南瓜-青如意",
-          "merged_crop_codes": [
-            "FT5"
-          ],
-          "trading_date": "2026-11-29",
-          "avg_price_per_kg": 40,
-          "mid_price_per_kg": 40,
-          "volume_kg": 2350,
-          "is_fallback": true
         },
         {
           "market_code": "338",
