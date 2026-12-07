@@ -1,18 +1,18 @@
 {
-  "snapshot_date": "2026-12-06",
-  "generated_at": "2026-12-06T23:15:43.571Z",
+  "snapshot_date": "2026-12-07",
+  "generated_at": "2026-12-07T02:51:59.738Z",
   "source_mode": "LIVE",
   "parse_log": {
-    "total_raw_records": 4303,
-    "accepted_records": 4274,
+    "total_raw_records": 4360,
+    "accepted_records": 4331,
     "deduplicated_count": 0,
     "skipped_missing_fields": 0,
     "skipped_non_kg": 0,
     "skipped_non_positive": 0,
     "skipped_outliers": 29,
-    "fallback_market_count": 168,
+    "fallback_market_count": 717,
     "notes": [
-      "Excluded outlier: LF2 @ 台中市(400) 2026-12-05 price=15 (median=61.7)",
+      "Excluded outlier: LF2 @ 台中市(400) 2026-12-05 price=15 (median=62.0)",
       "Excluded outlier: SA6 @ 桃農(338) 2026-12-05 price=3 (median=19.0)",
       "Excluded outlier: SD1 @ 台中市(400) 2026-12-02 price=5 (median=20.7)",
       "Excluded outlier: SD9 @ 鳳山區(830) 2026-12-02 price=4.5 (median=25.0)",
@@ -26,7 +26,7 @@
       "Excluded outlier: LK2 @ 三重區(241) 2026-12-06 price=8 (median=45.3)",
       "Excluded outlier: LC3 @ 屏東市(900) 2026-12-06 price=46 (median=15.0)",
       "Excluded outlier: LE1 @ 屏東市(900) 2026-12-06 price=9.6 (median=60.6)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-06 price=9 (median=80.4)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-06 price=9 (median=81.7)",
       "Excluded outlier: FN3 @ 台北二(104) 2026-12-01 price=10 (median=47.9)",
       "Excluded outlier: SF1 @ 桃農(338) 2026-12-05 price=15 (median=63.8)",
       "Excluded outlier: SF1 @ 屏東市(900) 2026-12-05 price=15.1 (median=63.8)",
@@ -38,18 +38,18 @@
       "Excluded outlier: FU2 @ 屏東市(900) 2026-12-06 price=15 (median=80.7)",
       "Excluded outlier: FU2 @ 屏東市(900) 2026-12-05 price=15 (median=80.7)",
       "Excluded outlier: FU2 @ 屏東市(900) 2026-12-04 price=12 (median=80.7)",
-      "Excluded outlier: LJ4 @ 三重區(241) 2026-12-06 price=5 (median=27.5)",
-      "Excluded outlier: LJ4 @ 桃農(338) 2026-12-06 price=6.5 (median=27.5)",
-      "Excluded outlier: FL6 @ 豐原區(420) 2026-12-05 price=25 (median=109.5)"
+      "Excluded outlier: LJ4 @ 三重區(241) 2026-12-06 price=5 (median=27.6)",
+      "Excluded outlier: LJ4 @ 桃農(338) 2026-12-06 price=6.5 (median=27.6)",
+      "Excluded outlier: FL6 @ 豐原區(420) 2026-12-05 price=25 (median=109.8)"
     ]
   },
   "prices": {
     "VEG_001": {
       "food_id": "VEG_001",
       "common_name": "高麗菜",
-      "wholesale_avg_per_kg": 15.46,
+      "wholesale_avg_per_kg": 15.57,
       "market_count": 17,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -65,7 +65,7 @@
           "avg_price_per_kg": 15.98,
           "mid_price_per_kg": 15.4,
           "volume_kg": 70781,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -80,7 +80,7 @@
           "avg_price_per_kg": 14.1,
           "mid_price_per_kg": 13.58,
           "volume_kg": 159693,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -95,7 +95,7 @@
           "avg_price_per_kg": 13.59,
           "mid_price_per_kg": 12.79,
           "volume_kg": 38180,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -110,7 +110,7 @@
           "avg_price_per_kg": 10.8,
           "mid_price_per_kg": 9.89,
           "volume_kg": 27175,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -140,7 +140,7 @@
           "avg_price_per_kg": 8.84,
           "mid_price_per_kg": 8.84,
           "volume_kg": 36652,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -155,7 +155,7 @@
           "avg_price_per_kg": 9.77,
           "mid_price_per_kg": 10.65,
           "volume_kg": 24368,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -170,7 +170,7 @@
           "avg_price_per_kg": 10.88,
           "mid_price_per_kg": 10.42,
           "volume_kg": 14880,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -195,10 +195,10 @@
             "LA1",
             "LA2"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 13.07,
-          "mid_price_per_kg": 12.46,
-          "volume_kg": 35970,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 15,
+          "mid_price_per_kg": 15,
+          "volume_kg": 7878,
           "is_fallback": false
         },
         {
@@ -213,7 +213,7 @@
           "avg_price_per_kg": 14.48,
           "mid_price_per_kg": 20,
           "volume_kg": 1156,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -223,10 +223,10 @@
           "merged_crop_codes": [
             "LA1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 15.8,
           "mid_price_per_kg": 15,
-          "volume_kg": 199407,
+          "volume_kg": 193147,
           "is_fallback": true
         },
         {
@@ -242,7 +242,7 @@
           "avg_price_per_kg": 23.74,
           "mid_price_per_kg": 23.91,
           "volume_kg": 39327,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -256,7 +256,7 @@
           "avg_price_per_kg": 18.4,
           "mid_price_per_kg": 18.6,
           "volume_kg": 11320,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -270,7 +270,7 @@
           "avg_price_per_kg": 21.2,
           "mid_price_per_kg": 21.2,
           "volume_kg": 16594,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -324,7 +324,7 @@
           "avg_price_per_kg": 56.75,
           "mid_price_per_kg": 54.88,
           "volume_kg": 3693,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -339,7 +339,7 @@
           "avg_price_per_kg": 59.82,
           "mid_price_per_kg": 64.1,
           "volume_kg": 4952,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -354,7 +354,7 @@
           "avg_price_per_kg": 55.24,
           "mid_price_per_kg": 55.71,
           "volume_kg": 1847,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -368,7 +368,7 @@
           "avg_price_per_kg": 46.3,
           "mid_price_per_kg": 47.4,
           "volume_kg": 1090,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -383,7 +383,7 @@
           "avg_price_per_kg": 67.64,
           "mid_price_per_kg": 68.3,
           "volume_kg": 1260,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -398,7 +398,7 @@
           "avg_price_per_kg": 42.62,
           "mid_price_per_kg": 44.85,
           "volume_kg": 665,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -412,7 +412,7 @@
           "avg_price_per_kg": 46.3,
           "mid_price_per_kg": 46.3,
           "volume_kg": 500,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -422,10 +422,10 @@
           "merged_crop_codes": [
             "LF2"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 80.2,
           "mid_price_per_kg": 83.4,
-          "volume_kg": 14397,
+          "volume_kg": 13473,
           "is_fallback": true
         },
         {
@@ -440,7 +440,7 @@
           "avg_price_per_kg": 48.67,
           "mid_price_per_kg": 45,
           "volume_kg": 1176,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -454,7 +454,7 @@
           "avg_price_per_kg": 42.9,
           "mid_price_per_kg": 44.5,
           "volume_kg": 500,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -506,7 +506,7 @@
           "avg_price_per_kg": 32.4,
           "mid_price_per_kg": 29.2,
           "volume_kg": 11139,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -520,7 +520,7 @@
           "avg_price_per_kg": 23,
           "mid_price_per_kg": 21.4,
           "volume_kg": 20208,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -534,7 +534,7 @@
           "avg_price_per_kg": 27.2,
           "mid_price_per_kg": 23.9,
           "volume_kg": 3190,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -548,7 +548,7 @@
           "avg_price_per_kg": 23.1,
           "mid_price_per_kg": 23,
           "volume_kg": 2692,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -576,7 +576,7 @@
           "avg_price_per_kg": 28,
           "mid_price_per_kg": 26.8,
           "volume_kg": 3813,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -590,7 +590,7 @@
           "avg_price_per_kg": 19.5,
           "mid_price_per_kg": 19.1,
           "volume_kg": 2462,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -604,7 +604,7 @@
           "avg_price_per_kg": 23.1,
           "mid_price_per_kg": 23.1,
           "volume_kg": 1100,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -618,7 +618,7 @@
           "avg_price_per_kg": 37.6,
           "mid_price_per_kg": 38.5,
           "volume_kg": 2948,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -632,7 +632,7 @@
           "avg_price_per_kg": 18.9,
           "mid_price_per_kg": 17.9,
           "volume_kg": 1410,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -646,7 +646,7 @@
           "avg_price_per_kg": 15,
           "mid_price_per_kg": 15.3,
           "volume_kg": 715,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -670,7 +670,7 @@
           "avg_price_per_kg": 16.8,
           "mid_price_per_kg": 16.7,
           "volume_kg": 10903,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -684,7 +684,7 @@
           "avg_price_per_kg": 20.4,
           "mid_price_per_kg": 19.1,
           "volume_kg": 20168,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -698,7 +698,7 @@
           "avg_price_per_kg": 20.1,
           "mid_price_per_kg": 20.1,
           "volume_kg": 4343,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -712,7 +712,7 @@
           "avg_price_per_kg": 19.2,
           "mid_price_per_kg": 19.4,
           "volume_kg": 3288,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -740,7 +740,7 @@
           "avg_price_per_kg": 22.1,
           "mid_price_per_kg": 23,
           "volume_kg": 7040,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -754,7 +754,7 @@
           "avg_price_per_kg": 18.6,
           "mid_price_per_kg": 19,
           "volume_kg": 3796,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -768,7 +768,7 @@
           "avg_price_per_kg": 21.8,
           "mid_price_per_kg": 21.4,
           "volume_kg": 2610,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -782,7 +782,7 @@
           "avg_price_per_kg": 29.12,
           "mid_price_per_kg": 27.7,
           "volume_kg": 4239,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -796,7 +796,7 @@
           "avg_price_per_kg": 18.6,
           "mid_price_per_kg": 17.7,
           "volume_kg": 1760,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -810,7 +810,7 @@
           "avg_price_per_kg": 16.9,
           "mid_price_per_kg": 16.9,
           "volume_kg": 4198,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -819,7 +819,7 @@
       "common_name": "菠菜",
       "wholesale_avg_per_kg": 35.72,
       "market_count": 14,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -835,7 +835,7 @@
           "avg_price_per_kg": 30.58,
           "mid_price_per_kg": 29.72,
           "volume_kg": 15928,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -850,7 +850,7 @@
           "avg_price_per_kg": 33.81,
           "mid_price_per_kg": 32.45,
           "volume_kg": 23125,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -865,7 +865,7 @@
           "avg_price_per_kg": 33.43,
           "mid_price_per_kg": 33.15,
           "volume_kg": 6116,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -880,7 +880,7 @@
           "avg_price_per_kg": 29.12,
           "mid_price_per_kg": 29.12,
           "volume_kg": 5603,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -908,7 +908,7 @@
           "avg_price_per_kg": 41,
           "mid_price_per_kg": 41.7,
           "volume_kg": 4439,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -923,7 +923,7 @@
           "avg_price_per_kg": 32.23,
           "mid_price_per_kg": 35.59,
           "volume_kg": 6833,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -937,7 +937,7 @@
           "avg_price_per_kg": 35.2,
           "mid_price_per_kg": 34.2,
           "volume_kg": 2680,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -947,10 +947,10 @@
           "merged_crop_codes": [
             "LH2"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 38.5,
           "mid_price_per_kg": 40,
-          "volume_kg": 250,
+          "volume_kg": 200,
           "is_fallback": false
         },
         {
@@ -975,10 +975,10 @@
           "merged_crop_codes": [
             "LH2"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 38.6,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 38.5,
           "mid_price_per_kg": 40,
-          "volume_kg": 37867,
+          "volume_kg": 38960,
           "is_fallback": true
         },
         {
@@ -994,7 +994,7 @@
           "avg_price_per_kg": 41.48,
           "mid_price_per_kg": 39.51,
           "volume_kg": 4666,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -1009,7 +1009,7 @@
           "avg_price_per_kg": 28.09,
           "mid_price_per_kg": 24.18,
           "volume_kg": 2050,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -1024,16 +1024,16 @@
           "avg_price_per_kg": 31.81,
           "mid_price_per_kg": 32.56,
           "volume_kg": 6150,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
     "VEG_006": {
       "food_id": "VEG_006",
       "common_name": "小白菜",
-      "wholesale_avg_per_kg": 29.27,
+      "wholesale_avg_per_kg": 29.28,
       "market_count": 15,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -1049,7 +1049,7 @@
           "avg_price_per_kg": 28.53,
           "mid_price_per_kg": 28.58,
           "volume_kg": 10852,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -1064,7 +1064,7 @@
           "avg_price_per_kg": 29.66,
           "mid_price_per_kg": 28.54,
           "volume_kg": 15752,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -1079,7 +1079,7 @@
           "avg_price_per_kg": 29.06,
           "mid_price_per_kg": 29.46,
           "volume_kg": 4897,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -1094,7 +1094,7 @@
           "avg_price_per_kg": 25.63,
           "mid_price_per_kg": 26.13,
           "volume_kg": 3621,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -1123,7 +1123,7 @@
           "avg_price_per_kg": 29.14,
           "mid_price_per_kg": 28.9,
           "volume_kg": 4024,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -1138,7 +1138,7 @@
           "avg_price_per_kg": 24.75,
           "mid_price_per_kg": 25.21,
           "volume_kg": 4885,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -1153,7 +1153,7 @@
           "avg_price_per_kg": 28.48,
           "mid_price_per_kg": 27.82,
           "volume_kg": 4310,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -1163,10 +1163,10 @@
           "merged_crop_codes": [
             "LB1"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 27.5,
           "mid_price_per_kg": 27.5,
-          "volume_kg": 350,
+          "volume_kg": 302,
           "is_fallback": false
         },
         {
@@ -1177,10 +1177,10 @@
           "merged_crop_codes": [
             "LB2"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 25,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 25.1,
           "mid_price_per_kg": 25,
-          "volume_kg": 20100,
+          "volume_kg": 19827,
           "is_fallback": true
         },
         {
@@ -1196,7 +1196,7 @@
           "avg_price_per_kg": 37.59,
           "mid_price_per_kg": 35.92,
           "volume_kg": 3808,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -1211,7 +1211,7 @@
           "avg_price_per_kg": 24.34,
           "mid_price_per_kg": 21.68,
           "volume_kg": 2680,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -1226,7 +1226,7 @@
           "avg_price_per_kg": 25.36,
           "mid_price_per_kg": 25.5,
           "volume_kg": 4533,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -1263,7 +1263,7 @@
       "common_name": "青江菜",
       "wholesale_avg_per_kg": 32.56,
       "market_count": 13,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -1278,7 +1278,7 @@
           "avg_price_per_kg": 29.7,
           "mid_price_per_kg": 30,
           "volume_kg": 6503,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -1292,7 +1292,7 @@
           "avg_price_per_kg": 32.2,
           "mid_price_per_kg": 29.9,
           "volume_kg": 13787,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -1306,7 +1306,7 @@
           "avg_price_per_kg": 30.9,
           "mid_price_per_kg": 32.1,
           "volume_kg": 2402,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -1320,7 +1320,7 @@
           "avg_price_per_kg": 32.7,
           "mid_price_per_kg": 34.4,
           "volume_kg": 1501,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -1348,7 +1348,7 @@
           "avg_price_per_kg": 34.1,
           "mid_price_per_kg": 32.6,
           "volume_kg": 1556,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -1362,7 +1362,7 @@
           "avg_price_per_kg": 29.4,
           "mid_price_per_kg": 37,
           "volume_kg": 2072,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -1376,7 +1376,7 @@
           "avg_price_per_kg": 34.5,
           "mid_price_per_kg": 32.2,
           "volume_kg": 3711,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -1386,10 +1386,10 @@
           "merged_crop_codes": [
             "LD1"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 29.5,
-          "mid_price_per_kg": 30,
-          "volume_kg": 350,
+          "mid_price_per_kg": 29.9,
+          "volume_kg": 301,
           "is_fallback": false
         },
         {
@@ -1400,10 +1400,10 @@
           "merged_crop_codes": [
             "LD1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 29.7,
           "mid_price_per_kg": 30,
-          "volume_kg": 18552,
+          "volume_kg": 17644,
           "is_fallback": true
         },
         {
@@ -1418,7 +1418,7 @@
           "avg_price_per_kg": 44.84,
           "mid_price_per_kg": 46,
           "volume_kg": 3383,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -1432,7 +1432,7 @@
           "avg_price_per_kg": 25.7,
           "mid_price_per_kg": 23.4,
           "volume_kg": 1150,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -1446,7 +1446,7 @@
           "avg_price_per_kg": 30,
           "mid_price_per_kg": 31.9,
           "volume_kg": 1111,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -1470,7 +1470,7 @@
           "avg_price_per_kg": 37.3,
           "mid_price_per_kg": 37.8,
           "volume_kg": 165,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -1484,7 +1484,7 @@
           "avg_price_per_kg": 52.1,
           "mid_price_per_kg": 42.2,
           "volume_kg": 159,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -1498,7 +1498,7 @@
           "avg_price_per_kg": 26.3,
           "mid_price_per_kg": 25.4,
           "volume_kg": 60,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -1512,7 +1512,7 @@
           "avg_price_per_kg": 31.4,
           "mid_price_per_kg": 32.5,
           "volume_kg": 288,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -1526,7 +1526,7 @@
           "avg_price_per_kg": 34.6,
           "mid_price_per_kg": 34.7,
           "volume_kg": 75,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -1575,9 +1575,9 @@
     "VEG_009": {
       "food_id": "VEG_009",
       "common_name": "青花菜",
-      "wholesale_avg_per_kg": 29.74,
+      "wholesale_avg_per_kg": 29.97,
       "market_count": 15,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -1592,7 +1592,7 @@
           "avg_price_per_kg": 33.9,
           "mid_price_per_kg": 34.4,
           "volume_kg": 17816,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -1606,7 +1606,7 @@
           "avg_price_per_kg": 33.5,
           "mid_price_per_kg": 34.3,
           "volume_kg": 36574,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -1620,7 +1620,7 @@
           "avg_price_per_kg": 29.4,
           "mid_price_per_kg": 28,
           "volume_kg": 8476,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -1634,7 +1634,7 @@
           "avg_price_per_kg": 24.7,
           "mid_price_per_kg": 24.7,
           "volume_kg": 11644,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -1662,7 +1662,7 @@
           "avg_price_per_kg": 38.5,
           "mid_price_per_kg": 41,
           "volume_kg": 5596,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -1676,7 +1676,7 @@
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 23.6,
           "volume_kg": 6978,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -1690,7 +1690,7 @@
           "avg_price_per_kg": 26.3,
           "mid_price_per_kg": 24.4,
           "volume_kg": 3632,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -1700,10 +1700,10 @@
           "merged_crop_codes": [
             "FR1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 17.5,
-          "mid_price_per_kg": 17.8,
-          "volume_kg": 6187,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 20.9,
+          "mid_price_per_kg": 20.8,
+          "volume_kg": 1194,
           "is_fallback": false
         },
         {
@@ -1714,10 +1714,10 @@
           "merged_crop_codes": [
             "FR1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 38,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 38.1,
           "mid_price_per_kg": 40,
-          "volume_kg": 21400,
+          "volume_kg": 21820,
           "is_fallback": true
         },
         {
@@ -1732,7 +1732,7 @@
           "avg_price_per_kg": 30.14,
           "mid_price_per_kg": 31.4,
           "volume_kg": 4213,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -1746,7 +1746,7 @@
           "avg_price_per_kg": 22.5,
           "mid_price_per_kg": 21,
           "volume_kg": 1190,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -1760,7 +1760,7 @@
           "avg_price_per_kg": 25.9,
           "mid_price_per_kg": 26.8,
           "volume_kg": 4765,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -1795,9 +1795,9 @@
     "VEG_010": {
       "food_id": "VEG_010",
       "common_name": "白花椰菜",
-      "wholesale_avg_per_kg": 28.19,
+      "wholesale_avg_per_kg": 28.02,
       "market_count": 17,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -1812,7 +1812,7 @@
           "avg_price_per_kg": 26.1,
           "mid_price_per_kg": 23.9,
           "volume_kg": 13825,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -1826,7 +1826,7 @@
           "avg_price_per_kg": 38.2,
           "mid_price_per_kg": 37.5,
           "volume_kg": 18874,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -1840,7 +1840,7 @@
           "avg_price_per_kg": 21.8,
           "mid_price_per_kg": 22.8,
           "volume_kg": 9459,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -1854,7 +1854,7 @@
           "avg_price_per_kg": 20.4,
           "mid_price_per_kg": 21,
           "volume_kg": 9606,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -1882,7 +1882,7 @@
           "avg_price_per_kg": 25.6,
           "mid_price_per_kg": 26.8,
           "volume_kg": 8977,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -1896,7 +1896,7 @@
           "avg_price_per_kg": 20.1,
           "mid_price_per_kg": 19.3,
           "volume_kg": 6931,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -1910,7 +1910,7 @@
           "avg_price_per_kg": 21.4,
           "mid_price_per_kg": 21.4,
           "volume_kg": 800,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -1934,10 +1934,10 @@
           "merged_crop_codes": [
             "FB1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 22,
-          "mid_price_per_kg": 22.1,
-          "volume_kg": 23800,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 19,
+          "mid_price_per_kg": 19.2,
+          "volume_kg": 19378,
           "is_fallback": false
         },
         {
@@ -1952,7 +1952,7 @@
           "avg_price_per_kg": 39.23,
           "mid_price_per_kg": 30,
           "volume_kg": 192,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -1962,10 +1962,10 @@
           "merged_crop_codes": [
             "FB1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 22.1,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 22.2,
           "mid_price_per_kg": 22.5,
-          "volume_kg": 30157,
+          "volume_kg": 29635,
           "is_fallback": true
         },
         {
@@ -1980,7 +1980,7 @@
           "avg_price_per_kg": 31.33,
           "mid_price_per_kg": 27.3,
           "volume_kg": 6607,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -1995,7 +1995,7 @@
           "avg_price_per_kg": 24.64,
           "mid_price_per_kg": 22.34,
           "volume_kg": 1900,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -2010,7 +2010,7 @@
           "avg_price_per_kg": 27.4,
           "mid_price_per_kg": 27.4,
           "volume_kg": 17453,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -2045,9 +2045,9 @@
     "VEG_011": {
       "food_id": "VEG_011",
       "common_name": "紅蘿蔔",
-      "wholesale_avg_per_kg": 32.91,
+      "wholesale_avg_per_kg": 32.92,
       "market_count": 15,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -2063,7 +2063,7 @@
           "avg_price_per_kg": 34.7,
           "mid_price_per_kg": 36.1,
           "volume_kg": 7896,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -2078,7 +2078,7 @@
           "avg_price_per_kg": 35.04,
           "mid_price_per_kg": 34.65,
           "volume_kg": 24830,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -2093,7 +2093,7 @@
           "avg_price_per_kg": 30.84,
           "mid_price_per_kg": 29.6,
           "volume_kg": 6697,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -2108,7 +2108,7 @@
           "avg_price_per_kg": 27.49,
           "mid_price_per_kg": 28.97,
           "volume_kg": 5185,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -2138,7 +2138,7 @@
           "avg_price_per_kg": 39.07,
           "mid_price_per_kg": 39.14,
           "volume_kg": 3550,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -2153,7 +2153,7 @@
           "avg_price_per_kg": 30.47,
           "mid_price_per_kg": 33.62,
           "volume_kg": 7296,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -2168,7 +2168,7 @@
           "avg_price_per_kg": 34.16,
           "mid_price_per_kg": 34.76,
           "volume_kg": 1610,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -2178,10 +2178,10 @@
           "merged_crop_codes": [
             "SB1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 26.5,
-          "mid_price_per_kg": 25.7,
-          "volume_kg": 2156,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 26.6,
+          "mid_price_per_kg": 25,
+          "volume_kg": 500,
           "is_fallback": false
         },
         {
@@ -2192,10 +2192,10 @@
           "merged_crop_codes": [
             "SB2"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 36.4,
           "mid_price_per_kg": 38,
-          "volume_kg": 22400,
+          "volume_kg": 21280,
           "is_fallback": true
         },
         {
@@ -2211,7 +2211,7 @@
           "avg_price_per_kg": 35.03,
           "mid_price_per_kg": 36.13,
           "volume_kg": 6250,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -2225,7 +2225,7 @@
           "avg_price_per_kg": 26.4,
           "mid_price_per_kg": 26.3,
           "volume_kg": 2330,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -2239,7 +2239,7 @@
           "avg_price_per_kg": 29.6,
           "mid_price_per_kg": 29.6,
           "volume_kg": 3250,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -2292,7 +2292,7 @@
           "avg_price_per_kg": 13.19,
           "mid_price_per_kg": 13.02,
           "volume_kg": 31144,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -2307,7 +2307,7 @@
           "avg_price_per_kg": 9.77,
           "mid_price_per_kg": 9.36,
           "volume_kg": 63074,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -2322,7 +2322,7 @@
           "avg_price_per_kg": 10.06,
           "mid_price_per_kg": 9.57,
           "volume_kg": 13684,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -2337,7 +2337,7 @@
           "avg_price_per_kg": 11.28,
           "mid_price_per_kg": 11.19,
           "volume_kg": 13126,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -2365,7 +2365,7 @@
           "avg_price_per_kg": 13.9,
           "mid_price_per_kg": 15.3,
           "volume_kg": 10150,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -2380,7 +2380,7 @@
           "avg_price_per_kg": 11.07,
           "mid_price_per_kg": 12.93,
           "volume_kg": 12381,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -2394,7 +2394,7 @@
           "avg_price_per_kg": 8.5,
           "mid_price_per_kg": 8.7,
           "volume_kg": 5140,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "540",
@@ -2408,7 +2408,7 @@
           "avg_price_per_kg": 12.53,
           "mid_price_per_kg": 11,
           "volume_kg": 685,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -2422,7 +2422,7 @@
           "avg_price_per_kg": 12.28,
           "mid_price_per_kg": 11.3,
           "volume_kg": 10735,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -2436,7 +2436,7 @@
           "avg_price_per_kg": 9,
           "mid_price_per_kg": 9.2,
           "volume_kg": 7850,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -2450,7 +2450,7 @@
           "avg_price_per_kg": 6.7,
           "mid_price_per_kg": 6.7,
           "volume_kg": 5170,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -2473,7 +2473,7 @@
       "common_name": "洋蔥",
       "wholesale_avg_per_kg": 24.62,
       "market_count": 14,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -2489,7 +2489,7 @@
           "avg_price_per_kg": 24.83,
           "mid_price_per_kg": 24.05,
           "volume_kg": 11856,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -2504,7 +2504,7 @@
           "avg_price_per_kg": 25.52,
           "mid_price_per_kg": 24.58,
           "volume_kg": 12776,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -2519,7 +2519,7 @@
           "avg_price_per_kg": 28.64,
           "mid_price_per_kg": 25.54,
           "volume_kg": 7500,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -2534,7 +2534,7 @@
           "avg_price_per_kg": 22.05,
           "mid_price_per_kg": 21.75,
           "volume_kg": 3972,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -2563,7 +2563,7 @@
           "avg_price_per_kg": 20.72,
           "mid_price_per_kg": 21.19,
           "volume_kg": 4744,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -2578,7 +2578,7 @@
           "avg_price_per_kg": 21.13,
           "mid_price_per_kg": 22.23,
           "volume_kg": 6872,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -2592,7 +2592,7 @@
           "avg_price_per_kg": 24,
           "mid_price_per_kg": 24,
           "volume_kg": 2430,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -2602,10 +2602,10 @@
           "merged_crop_codes": [
             "SD9"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 25,
-          "volume_kg": 800,
+          "volume_kg": 501,
           "is_fallback": false
         },
         {
@@ -2616,10 +2616,10 @@
           "merged_crop_codes": [
             "SD9"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 25,
-          "volume_kg": 18000,
+          "volume_kg": 17280,
           "is_fallback": true
         },
         {
@@ -2635,7 +2635,7 @@
           "avg_price_per_kg": 26.64,
           "mid_price_per_kg": 26.21,
           "volume_kg": 7673,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -2649,7 +2649,7 @@
           "avg_price_per_kg": 21.1,
           "mid_price_per_kg": 21.1,
           "volume_kg": 1440,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -2684,9 +2684,9 @@
     "VEG_014": {
       "food_id": "VEG_014",
       "common_name": "小黃瓜",
-      "wholesale_avg_per_kg": 59.81,
+      "wholesale_avg_per_kg": 59.26,
       "market_count": 16,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -2701,7 +2701,7 @@
           "avg_price_per_kg": 62,
           "mid_price_per_kg": 62.7,
           "volume_kg": 10670,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -2715,7 +2715,7 @@
           "avg_price_per_kg": 73.5,
           "mid_price_per_kg": 74.7,
           "volume_kg": 21858,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -2729,7 +2729,7 @@
           "avg_price_per_kg": 61.4,
           "mid_price_per_kg": 61.8,
           "volume_kg": 3788.5,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -2743,7 +2743,7 @@
           "avg_price_per_kg": 65.6,
           "mid_price_per_kg": 67.8,
           "volume_kg": 2862,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -2771,7 +2771,7 @@
           "avg_price_per_kg": 58,
           "mid_price_per_kg": 57.7,
           "volume_kg": 3284,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -2785,7 +2785,7 @@
           "avg_price_per_kg": 50.1,
           "mid_price_per_kg": 46.5,
           "volume_kg": 4081,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -2799,7 +2799,7 @@
           "avg_price_per_kg": 51,
           "mid_price_per_kg": 50,
           "volume_kg": 1939,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -2809,10 +2809,10 @@
           "merged_crop_codes": [
             "FD1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 75.9,
-          "mid_price_per_kg": 77.4,
-          "volume_kg": 340,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 62.4,
+          "mid_price_per_kg": 60.7,
+          "volume_kg": 197,
           "is_fallback": false
         },
         {
@@ -2837,10 +2837,10 @@
           "merged_crop_codes": [
             "FD1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 53.4,
-          "mid_price_per_kg": 55.6,
-          "volume_kg": 21295,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 58.1,
+          "mid_price_per_kg": 61.2,
+          "volume_kg": 18798,
           "is_fallback": true
         },
         {
@@ -2855,7 +2855,7 @@
           "avg_price_per_kg": 69.97,
           "mid_price_per_kg": 70.6,
           "volume_kg": 2400,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -2869,7 +2869,7 @@
           "avg_price_per_kg": 53.5,
           "mid_price_per_kg": 52.6,
           "volume_kg": 740,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -2883,7 +2883,7 @@
           "avg_price_per_kg": 43.8,
           "mid_price_per_kg": 44.7,
           "volume_kg": 2746,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -2918,9 +2918,9 @@
     "VEG_015": {
       "food_id": "VEG_015",
       "common_name": "牛番茄",
-      "wholesale_avg_per_kg": 49.4,
+      "wholesale_avg_per_kg": 49.67,
       "market_count": 16,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -2935,7 +2935,7 @@
           "avg_price_per_kg": 48.3,
           "mid_price_per_kg": 47.7,
           "volume_kg": 11054,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -2949,7 +2949,7 @@
           "avg_price_per_kg": 60.3,
           "mid_price_per_kg": 58,
           "volume_kg": 32302,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -2963,7 +2963,7 @@
           "avg_price_per_kg": 43,
           "mid_price_per_kg": 36.9,
           "volume_kg": 4575,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -2977,7 +2977,7 @@
           "avg_price_per_kg": 42,
           "mid_price_per_kg": 39.5,
           "volume_kg": 6737,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -3005,7 +3005,7 @@
           "avg_price_per_kg": 50.9,
           "mid_price_per_kg": 50.6,
           "volume_kg": 6362,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3019,7 +3019,7 @@
           "avg_price_per_kg": 37.4,
           "mid_price_per_kg": 29.6,
           "volume_kg": 5018,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -3033,7 +3033,7 @@
           "avg_price_per_kg": 37.4,
           "mid_price_per_kg": 36.3,
           "volume_kg": 900,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -3043,10 +3043,10 @@
           "merged_crop_codes": [
             "FJ3"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 54.9,
-          "mid_price_per_kg": 54.8,
-          "volume_kg": 300,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 61.9,
+          "mid_price_per_kg": 64.9,
+          "volume_kg": 277,
           "is_fallback": false
         },
         {
@@ -3061,7 +3061,7 @@
           "avg_price_per_kg": 40.38,
           "mid_price_per_kg": 45,
           "volume_kg": 418,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -3071,10 +3071,10 @@
           "merged_crop_codes": [
             "FJ3"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 69.1,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 66.4,
           "mid_price_per_kg": 70,
-          "volume_kg": 33600,
+          "volume_kg": 33392,
           "is_fallback": true
         },
         {
@@ -3089,7 +3089,7 @@
           "avg_price_per_kg": 59.96,
           "mid_price_per_kg": 57.9,
           "volume_kg": 5763,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -3103,7 +3103,7 @@
           "avg_price_per_kg": 21.7,
           "mid_price_per_kg": 15.8,
           "volume_kg": 740,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -3117,7 +3117,7 @@
           "avg_price_per_kg": 37.1,
           "mid_price_per_kg": 37.1,
           "volume_kg": 4060,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -3169,7 +3169,7 @@
           "avg_price_per_kg": 52,
           "mid_price_per_kg": 57.2,
           "volume_kg": 780,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3183,7 +3183,7 @@
           "avg_price_per_kg": 42.1,
           "mid_price_per_kg": 42.5,
           "volume_kg": 635,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3197,7 +3197,7 @@
           "avg_price_per_kg": 18,
           "mid_price_per_kg": 18,
           "volume_kg": 2837,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3211,7 +3211,7 @@
           "avg_price_per_kg": 42,
           "mid_price_per_kg": 42,
           "volume_kg": 120,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -3225,7 +3225,7 @@
           "avg_price_per_kg": 9.2,
           "mid_price_per_kg": 9.2,
           "volume_kg": 3150,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3239,7 +3239,7 @@
           "avg_price_per_kg": 25.9,
           "mid_price_per_kg": 22.7,
           "volume_kg": 280,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -3253,7 +3253,7 @@
           "avg_price_per_kg": 27.5,
           "mid_price_per_kg": 27.5,
           "volume_kg": 200,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -3267,7 +3267,7 @@
           "avg_price_per_kg": 40.11,
           "mid_price_per_kg": 38.3,
           "volume_kg": 950,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -3295,7 +3295,7 @@
           "avg_price_per_kg": 39.1,
           "mid_price_per_kg": 39.2,
           "volume_kg": 100,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -3319,7 +3319,7 @@
           "avg_price_per_kg": 167.7,
           "mid_price_per_kg": 159.4,
           "volume_kg": 135,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3333,7 +3333,7 @@
           "avg_price_per_kg": 147.4,
           "mid_price_per_kg": 150,
           "volume_kg": 102,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3347,7 +3347,7 @@
           "avg_price_per_kg": 55,
           "mid_price_per_kg": 55,
           "volume_kg": 57,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3361,7 +3361,7 @@
           "avg_price_per_kg": 158,
           "mid_price_per_kg": 158,
           "volume_kg": 44,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3389,7 +3389,7 @@
           "avg_price_per_kg": 100,
           "mid_price_per_kg": 100,
           "volume_kg": 113,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -3413,7 +3413,7 @@
           "avg_price_per_kg": 65,
           "mid_price_per_kg": 66.4,
           "volume_kg": 330,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3427,7 +3427,7 @@
           "avg_price_per_kg": 65.1,
           "mid_price_per_kg": 66.1,
           "volume_kg": 229,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3441,7 +3441,7 @@
           "avg_price_per_kg": 64.6,
           "mid_price_per_kg": 66.2,
           "volume_kg": 44,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3455,7 +3455,7 @@
           "avg_price_per_kg": 54.4,
           "mid_price_per_kg": 57.3,
           "volume_kg": 50,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3469,7 +3469,7 @@
           "avg_price_per_kg": 63.3,
           "mid_price_per_kg": 60,
           "volume_kg": 172,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -3490,7 +3490,7 @@
     "VEG_019": {
       "food_id": "VEG_019",
       "common_name": "甜玉米",
-      "wholesale_avg_per_kg": 16.16,
+      "wholesale_avg_per_kg": 16.17,
       "market_count": 14,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -3507,7 +3507,7 @@
           "avg_price_per_kg": 20.2,
           "mid_price_per_kg": 19.5,
           "volume_kg": 13170,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3521,7 +3521,7 @@
           "avg_price_per_kg": 16,
           "mid_price_per_kg": 15.9,
           "volume_kg": 27422,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3535,7 +3535,7 @@
           "avg_price_per_kg": 12.2,
           "mid_price_per_kg": 12.4,
           "volume_kg": 5870,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3549,7 +3549,7 @@
           "avg_price_per_kg": 13.6,
           "mid_price_per_kg": 14.5,
           "volume_kg": 3760,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -3577,7 +3577,7 @@
           "avg_price_per_kg": 19.5,
           "mid_price_per_kg": 19.9,
           "volume_kg": 3910,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3591,7 +3591,7 @@
           "avg_price_per_kg": 15.1,
           "mid_price_per_kg": 13.5,
           "volume_kg": 6260,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -3605,7 +3605,7 @@
           "avg_price_per_kg": 13.6,
           "mid_price_per_kg": 13.7,
           "volume_kg": 3218.5,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -3615,10 +3615,10 @@
           "merged_crop_codes": [
             "FY6"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 23.1,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 23.2,
           "mid_price_per_kg": 23.4,
-          "volume_kg": 30179,
+          "volume_kg": 29679,
           "is_fallback": true
         },
         {
@@ -3633,7 +3633,7 @@
           "avg_price_per_kg": 15.22,
           "mid_price_per_kg": 11.1,
           "volume_kg": 4616,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -3647,7 +3647,7 @@
           "avg_price_per_kg": 12.7,
           "mid_price_per_kg": 10.9,
           "volume_kg": 1350,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -3661,7 +3661,7 @@
           "avg_price_per_kg": 10.7,
           "mid_price_per_kg": 10.7,
           "volume_kg": 2450,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -3715,7 +3715,7 @@
           "avg_price_per_kg": 18.52,
           "mid_price_per_kg": 18.21,
           "volume_kg": 5033,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3730,7 +3730,7 @@
           "avg_price_per_kg": 16.55,
           "mid_price_per_kg": 16.54,
           "volume_kg": 13137,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3746,7 +3746,7 @@
           "avg_price_per_kg": 14.01,
           "mid_price_per_kg": 13.82,
           "volume_kg": 4363,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3762,7 +3762,7 @@
           "avg_price_per_kg": 12.21,
           "mid_price_per_kg": 11.67,
           "volume_kg": 3693,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -3777,7 +3777,7 @@
           "avg_price_per_kg": 16.9,
           "mid_price_per_kg": 17.23,
           "volume_kg": 3381,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -3792,7 +3792,7 @@
           "avg_price_per_kg": 14.95,
           "mid_price_per_kg": 14.47,
           "volume_kg": 2824,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -3807,7 +3807,7 @@
           "avg_price_per_kg": 15.13,
           "mid_price_per_kg": 15.2,
           "volume_kg": 1280,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -3821,7 +3821,7 @@
           "avg_price_per_kg": 19.8,
           "mid_price_per_kg": 19.8,
           "volume_kg": 160,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -3836,7 +3836,7 @@
           "avg_price_per_kg": 25.98,
           "mid_price_per_kg": 26.97,
           "volume_kg": 5120,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -3851,7 +3851,7 @@
           "avg_price_per_kg": 15.38,
           "mid_price_per_kg": 15.1,
           "volume_kg": 1580,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -3866,7 +3866,7 @@
           "avg_price_per_kg": 13.87,
           "mid_price_per_kg": 14.23,
           "volume_kg": 2512,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -3902,9 +3902,9 @@
     "VEG_021": {
       "food_id": "VEG_021",
       "common_name": "油菜",
-      "wholesale_avg_per_kg": 26.42,
+      "wholesale_avg_per_kg": 26.41,
       "market_count": 14,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -3919,7 +3919,7 @@
           "avg_price_per_kg": 30.7,
           "mid_price_per_kg": 32.5,
           "volume_kg": 1592,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -3933,7 +3933,7 @@
           "avg_price_per_kg": 34.2,
           "mid_price_per_kg": 35.3,
           "volume_kg": 3150,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -3947,7 +3947,7 @@
           "avg_price_per_kg": 26.4,
           "mid_price_per_kg": 26.7,
           "volume_kg": 1116,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3961,7 +3961,7 @@
           "avg_price_per_kg": 11.3,
           "mid_price_per_kg": 6.5,
           "volume_kg": 210,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -3989,7 +3989,7 @@
           "avg_price_per_kg": 15,
           "mid_price_per_kg": 15.8,
           "volume_kg": 350,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4003,7 +4003,7 @@
           "avg_price_per_kg": 23.2,
           "mid_price_per_kg": 24.6,
           "volume_kg": 1237,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4017,7 +4017,7 @@
           "avg_price_per_kg": 28.2,
           "mid_price_per_kg": 27,
           "volume_kg": 920,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -4027,10 +4027,10 @@
           "merged_crop_codes": [
             "LN1"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 29.5,
-          "mid_price_per_kg": 30,
-          "volume_kg": 350,
+          "mid_price_per_kg": 29.9,
+          "volume_kg": 301,
           "is_fallback": false
         },
         {
@@ -4041,10 +4041,10 @@
           "merged_crop_codes": [
             "LN1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 29.7,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 29.6,
           "mid_price_per_kg": 30,
-          "volume_kg": 17979,
+          "volume_kg": 17181,
           "is_fallback": true
         },
         {
@@ -4059,7 +4059,7 @@
           "avg_price_per_kg": 35.64,
           "mid_price_per_kg": 36.5,
           "volume_kg": 1682,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -4073,7 +4073,7 @@
           "avg_price_per_kg": 24.2,
           "mid_price_per_kg": 21.8,
           "volume_kg": 1220,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -4087,7 +4087,7 @@
           "avg_price_per_kg": 34.8,
           "mid_price_per_kg": 34.8,
           "volume_kg": 830,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -4108,9 +4108,9 @@
     "VEG_022": {
       "food_id": "VEG_022",
       "common_name": "芥藍菜",
-      "wholesale_avg_per_kg": 32.9,
+      "wholesale_avg_per_kg": 32.7,
       "market_count": 12,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -4125,7 +4125,7 @@
           "avg_price_per_kg": 27.3,
           "mid_price_per_kg": 23.7,
           "volume_kg": 364,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -4139,7 +4139,7 @@
           "avg_price_per_kg": 33.8,
           "mid_price_per_kg": 31.4,
           "volume_kg": 1957,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -4153,7 +4153,7 @@
           "avg_price_per_kg": 30.5,
           "mid_price_per_kg": 31.5,
           "volume_kg": 205,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -4181,7 +4181,7 @@
           "avg_price_per_kg": 21.4,
           "mid_price_per_kg": 18.6,
           "volume_kg": 526,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4195,7 +4195,7 @@
           "avg_price_per_kg": 16.6,
           "mid_price_per_kg": 27.8,
           "volume_kg": 619,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4209,7 +4209,7 @@
           "avg_price_per_kg": 30,
           "mid_price_per_kg": 30,
           "volume_kg": 17,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -4219,10 +4219,10 @@
           "merged_crop_codes": [
             "LK2"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 45.5,
           "mid_price_per_kg": 47.5,
-          "volume_kg": 250,
+          "volume_kg": 199,
           "is_fallback": false
         },
         {
@@ -4233,10 +4233,10 @@
           "merged_crop_codes": [
             "LK2"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 45.7,
-          "mid_price_per_kg": 47.5,
-          "volume_kg": 6504,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 43.3,
+          "mid_price_per_kg": 45,
+          "volume_kg": 6505,
           "is_fallback": true
         },
         {
@@ -4251,7 +4251,7 @@
           "avg_price_per_kg": 52.84,
           "mid_price_per_kg": 53.5,
           "volume_kg": 1090,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -4265,7 +4265,7 @@
           "avg_price_per_kg": 15.1,
           "mid_price_per_kg": 15.2,
           "volume_kg": 208,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -4286,7 +4286,7 @@
     "VEG_023": {
       "food_id": "VEG_023",
       "common_name": "A菜",
-      "wholesale_avg_per_kg": 37.51,
+      "wholesale_avg_per_kg": 37.52,
       "market_count": 12,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -4304,7 +4304,7 @@
           "avg_price_per_kg": 35.2,
           "mid_price_per_kg": 34.83,
           "volume_kg": 3138,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -4319,7 +4319,7 @@
           "avg_price_per_kg": 45.19,
           "mid_price_per_kg": 46.23,
           "volume_kg": 3346,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -4334,7 +4334,7 @@
           "avg_price_per_kg": 44.43,
           "mid_price_per_kg": 46.05,
           "volume_kg": 1160,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -4349,7 +4349,7 @@
           "avg_price_per_kg": 34.06,
           "mid_price_per_kg": 34.13,
           "volume_kg": 1299,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -4364,7 +4364,7 @@
           "avg_price_per_kg": 34.86,
           "mid_price_per_kg": 35.44,
           "volume_kg": 914,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4379,7 +4379,7 @@
           "avg_price_per_kg": 33.07,
           "mid_price_per_kg": 38.3,
           "volume_kg": 954,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4394,7 +4394,7 @@
           "avg_price_per_kg": 37.92,
           "mid_price_per_kg": 37.7,
           "volume_kg": 650,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -4404,10 +4404,10 @@
           "merged_crop_codes": [
             "LI3"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 46.8,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 46.9,
           "mid_price_per_kg": 47.5,
-          "volume_kg": 1935,
+          "volume_kg": 1790,
           "is_fallback": true
         },
         {
@@ -4423,7 +4423,7 @@
           "avg_price_per_kg": 46.95,
           "mid_price_per_kg": 50.28,
           "volume_kg": 616,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -4452,7 +4452,7 @@
           "avg_price_per_kg": 29.39,
           "mid_price_per_kg": 29.39,
           "volume_kg": 360,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -4490,7 +4490,7 @@
           "avg_price_per_kg": 41.4,
           "mid_price_per_kg": 40.7,
           "volume_kg": 2841,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -4504,7 +4504,7 @@
           "avg_price_per_kg": 43.1,
           "mid_price_per_kg": 41.3,
           "volume_kg": 5536,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -4518,7 +4518,7 @@
           "avg_price_per_kg": 33.3,
           "mid_price_per_kg": 28.3,
           "volume_kg": 1030,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -4532,7 +4532,7 @@
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 25.8,
           "volume_kg": 598,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -4546,7 +4546,7 @@
           "avg_price_per_kg": 29.8,
           "mid_price_per_kg": 30.5,
           "volume_kg": 721,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4560,7 +4560,7 @@
           "avg_price_per_kg": 22,
           "mid_price_per_kg": 24.3,
           "volume_kg": 805,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4574,7 +4574,7 @@
           "avg_price_per_kg": 25.1,
           "mid_price_per_kg": 26.2,
           "volume_kg": 500,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -4588,7 +4588,7 @@
           "avg_price_per_kg": 36.9,
           "mid_price_per_kg": 38.2,
           "volume_kg": 259,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -4602,7 +4602,7 @@
           "avg_price_per_kg": 23,
           "mid_price_per_kg": 20.4,
           "volume_kg": 1250,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -4616,7 +4616,7 @@
           "avg_price_per_kg": 24.2,
           "mid_price_per_kg": 25.7,
           "volume_kg": 391,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -4639,7 +4639,7 @@
       "common_name": "大白菜",
       "wholesale_avg_per_kg": 16.22,
       "market_count": 17,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -4655,7 +4655,7 @@
           "avg_price_per_kg": 13.53,
           "mid_price_per_kg": 13.65,
           "volume_kg": 23070,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -4670,7 +4670,7 @@
           "avg_price_per_kg": 14.85,
           "mid_price_per_kg": 15.06,
           "volume_kg": 39195,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -4685,7 +4685,7 @@
           "avg_price_per_kg": 10.89,
           "mid_price_per_kg": 11.14,
           "volume_kg": 12475,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -4700,7 +4700,7 @@
           "avg_price_per_kg": 10.38,
           "mid_price_per_kg": 9.87,
           "volume_kg": 13190,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -4729,7 +4729,7 @@
           "avg_price_per_kg": 9.7,
           "mid_price_per_kg": 9.3,
           "volume_kg": 13580,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4744,7 +4744,7 @@
           "avg_price_per_kg": 14.57,
           "mid_price_per_kg": 17.13,
           "volume_kg": 7576,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4759,7 +4759,7 @@
           "avg_price_per_kg": 14.97,
           "mid_price_per_kg": 15.17,
           "volume_kg": 6140,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -4783,10 +4783,10 @@
           "merged_crop_codes": [
             "LC1"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 14.5,
-          "mid_price_per_kg": 14.1,
-          "volume_kg": 23540,
+          "mid_price_per_kg": 14.2,
+          "volume_kg": 6000,
           "is_fallback": false
         },
         {
@@ -4811,10 +4811,10 @@
           "merged_crop_codes": [
             "LC1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 15,
           "mid_price_per_kg": 15,
-          "volume_kg": 63762,
+          "volume_kg": 61503,
           "is_fallback": true
         },
         {
@@ -4830,7 +4830,7 @@
           "avg_price_per_kg": 24.62,
           "mid_price_per_kg": 24.75,
           "volume_kg": 12128,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -4844,7 +4844,7 @@
           "avg_price_per_kg": 18.8,
           "mid_price_per_kg": 18,
           "volume_kg": 3400,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -4858,7 +4858,7 @@
           "avg_price_per_kg": 12.3,
           "mid_price_per_kg": 13.1,
           "volume_kg": 12172,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -4911,7 +4911,7 @@
           "avg_price_per_kg": 75.8,
           "mid_price_per_kg": 76.1,
           "volume_kg": 1313,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -4925,7 +4925,7 @@
           "avg_price_per_kg": 72.5,
           "mid_price_per_kg": 72.6,
           "volume_kg": 2472,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -4939,7 +4939,7 @@
           "avg_price_per_kg": 60.4,
           "mid_price_per_kg": 62.5,
           "volume_kg": 434,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -4953,7 +4953,7 @@
           "avg_price_per_kg": 62.1,
           "mid_price_per_kg": 62.2,
           "volume_kg": 725,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -4967,7 +4967,7 @@
           "avg_price_per_kg": 67.9,
           "mid_price_per_kg": 70.7,
           "volume_kg": 1004,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -4981,7 +4981,7 @@
           "avg_price_per_kg": 66.3,
           "mid_price_per_kg": 68.7,
           "volume_kg": 856,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -4995,7 +4995,7 @@
           "avg_price_per_kg": 74,
           "mid_price_per_kg": 76.7,
           "volume_kg": 250,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -5009,7 +5009,7 @@
           "avg_price_per_kg": 59.62,
           "mid_price_per_kg": 56.2,
           "volume_kg": 916,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -5023,7 +5023,7 @@
           "avg_price_per_kg": 56,
           "mid_price_per_kg": 56,
           "volume_kg": 1044,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -5044,7 +5044,7 @@
     "VEG_027": {
       "food_id": "VEG_027",
       "common_name": "茼蒿",
-      "wholesale_avg_per_kg": 41.08,
+      "wholesale_avg_per_kg": 41.06,
       "market_count": 13,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -5061,7 +5061,7 @@
           "avg_price_per_kg": 37.7,
           "mid_price_per_kg": 36.2,
           "volume_kg": 4517,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5075,7 +5075,7 @@
           "avg_price_per_kg": 47.8,
           "mid_price_per_kg": 44.3,
           "volume_kg": 8891,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5089,7 +5089,7 @@
           "avg_price_per_kg": 34.7,
           "mid_price_per_kg": 33.5,
           "volume_kg": 2043,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5103,7 +5103,7 @@
           "avg_price_per_kg": 35.4,
           "mid_price_per_kg": 34.7,
           "volume_kg": 1335,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -5131,7 +5131,7 @@
           "avg_price_per_kg": 40.7,
           "mid_price_per_kg": 39,
           "volume_kg": 1879,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5145,7 +5145,7 @@
           "avg_price_per_kg": 34.6,
           "mid_price_per_kg": 38.8,
           "volume_kg": 2158,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -5159,7 +5159,7 @@
           "avg_price_per_kg": 41.9,
           "mid_price_per_kg": 41.6,
           "volume_kg": 1039,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -5169,10 +5169,10 @@
           "merged_crop_codes": [
             "LL1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 48.3,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 48,
           "mid_price_per_kg": 50,
-          "volume_kg": 10185,
+          "volume_kg": 9632,
           "is_fallback": true
         },
         {
@@ -5187,7 +5187,7 @@
           "avg_price_per_kg": 53.12,
           "mid_price_per_kg": 48.6,
           "volume_kg": 2939,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -5201,7 +5201,7 @@
           "avg_price_per_kg": 29.3,
           "mid_price_per_kg": 25.6,
           "volume_kg": 1010,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -5215,7 +5215,7 @@
           "avg_price_per_kg": 34.5,
           "mid_price_per_kg": 34.5,
           "volume_kg": 3288,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -5253,7 +5253,7 @@
           "avg_price_per_kg": 48.2,
           "mid_price_per_kg": 47.6,
           "volume_kg": 679,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5267,7 +5267,7 @@
           "avg_price_per_kg": 53.5,
           "mid_price_per_kg": 54.4,
           "volume_kg": 1570,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5281,7 +5281,7 @@
           "avg_price_per_kg": 51,
           "mid_price_per_kg": 52.8,
           "volume_kg": 329,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5295,7 +5295,7 @@
           "avg_price_per_kg": 48.9,
           "mid_price_per_kg": 50.4,
           "volume_kg": 178,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -5309,7 +5309,7 @@
           "avg_price_per_kg": 58.3,
           "mid_price_per_kg": 58,
           "volume_kg": 486,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5323,7 +5323,7 @@
           "avg_price_per_kg": 28.6,
           "mid_price_per_kg": 28.9,
           "volume_kg": 274,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -5351,7 +5351,7 @@
           "avg_price_per_kg": 85.48,
           "mid_price_per_kg": 100,
           "volume_kg": 124,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -5365,7 +5365,7 @@
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 25,
           "volume_kg": 80,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -5389,7 +5389,7 @@
       "wholesale_avg_per_kg": 99.76,
       "market_count": 7,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -5403,7 +5403,7 @@
           "avg_price_per_kg": 99.2,
           "mid_price_per_kg": 100,
           "volume_kg": 1481,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5417,7 +5417,7 @@
           "avg_price_per_kg": 108.6,
           "mid_price_per_kg": 111.9,
           "volume_kg": 2747,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5431,7 +5431,7 @@
           "avg_price_per_kg": 89.6,
           "mid_price_per_kg": 91.8,
           "volume_kg": 640,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5445,7 +5445,7 @@
           "avg_price_per_kg": 93.4,
           "mid_price_per_kg": 91.3,
           "volume_kg": 366,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -5459,7 +5459,7 @@
           "avg_price_per_kg": 119.8,
           "mid_price_per_kg": 119.4,
           "volume_kg": 196,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5473,7 +5473,7 @@
           "avg_price_per_kg": 90.6,
           "mid_price_per_kg": 93.4,
           "volume_kg": 959,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -5487,7 +5487,7 @@
           "avg_price_per_kg": 97.1,
           "mid_price_per_kg": 97.1,
           "volume_kg": 400,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -5512,7 +5512,7 @@
           "avg_price_per_kg": 51.71,
           "mid_price_per_kg": 48.29,
           "volume_kg": 695,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5527,7 +5527,7 @@
           "avg_price_per_kg": 81.66,
           "mid_price_per_kg": 82.17,
           "volume_kg": 661,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5542,7 +5542,7 @@
           "avg_price_per_kg": 48.99,
           "mid_price_per_kg": 47.56,
           "volume_kg": 371,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5556,7 +5556,7 @@
           "avg_price_per_kg": 46.4,
           "mid_price_per_kg": 45.7,
           "volume_kg": 120,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -5570,7 +5570,7 @@
           "avg_price_per_kg": 42.8,
           "mid_price_per_kg": 44.3,
           "volume_kg": 598,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5584,7 +5584,7 @@
           "avg_price_per_kg": 23.5,
           "mid_price_per_kg": 24.9,
           "volume_kg": 297,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -5598,7 +5598,7 @@
           "avg_price_per_kg": 40,
           "mid_price_per_kg": 40,
           "volume_kg": 9,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -5612,7 +5612,7 @@
           "avg_price_per_kg": 89.6,
           "mid_price_per_kg": 91,
           "volume_kg": 272,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -5626,7 +5626,7 @@
           "avg_price_per_kg": 22.3,
           "mid_price_per_kg": 17.7,
           "volume_kg": 600,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -5661,7 +5661,7 @@
     "VEG_031": {
       "food_id": "VEG_031",
       "common_name": "絲瓜",
-      "wholesale_avg_per_kg": 47.32,
+      "wholesale_avg_per_kg": 47.33,
       "market_count": 15,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -5678,7 +5678,7 @@
           "avg_price_per_kg": 46,
           "mid_price_per_kg": 47.1,
           "volume_kg": 4421,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5692,7 +5692,7 @@
           "avg_price_per_kg": 50.9,
           "mid_price_per_kg": 51.2,
           "volume_kg": 14940,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5706,7 +5706,7 @@
           "avg_price_per_kg": 48.4,
           "mid_price_per_kg": 46.2,
           "volume_kg": 2099,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5720,7 +5720,7 @@
           "avg_price_per_kg": 42.5,
           "mid_price_per_kg": 43.5,
           "volume_kg": 1647,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -5748,7 +5748,7 @@
           "avg_price_per_kg": 55,
           "mid_price_per_kg": 57.1,
           "volume_kg": 883,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5762,7 +5762,7 @@
           "avg_price_per_kg": 35.7,
           "mid_price_per_kg": 34.6,
           "volume_kg": 2116,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -5776,7 +5776,7 @@
           "avg_price_per_kg": 38.2,
           "mid_price_per_kg": 37.9,
           "volume_kg": 1600,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -5790,7 +5790,7 @@
           "avg_price_per_kg": 54,
           "mid_price_per_kg": 56.7,
           "volume_kg": 50,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -5800,10 +5800,10 @@
           "merged_crop_codes": [
             "FF1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 53.3,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 53.4,
           "mid_price_per_kg": 55.6,
-          "volume_kg": 9176,
+          "volume_kg": 8508,
           "is_fallback": true
         },
         {
@@ -5818,7 +5818,7 @@
           "avg_price_per_kg": 58.64,
           "mid_price_per_kg": 56.9,
           "volume_kg": 1608,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -5832,7 +5832,7 @@
           "avg_price_per_kg": 41.5,
           "mid_price_per_kg": 39.2,
           "volume_kg": 990,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -5846,7 +5846,7 @@
           "avg_price_per_kg": 34.6,
           "mid_price_per_kg": 34.6,
           "volume_kg": 840,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -5881,9 +5881,9 @@
     "VEG_032": {
       "food_id": "VEG_032",
       "common_name": "苦瓜",
-      "wholesale_avg_per_kg": 49.64,
+      "wholesale_avg_per_kg": 50.83,
       "market_count": 17,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -5899,7 +5899,7 @@
           "avg_price_per_kg": 58.89,
           "mid_price_per_kg": 58.9,
           "volume_kg": 4202,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -5914,7 +5914,7 @@
           "avg_price_per_kg": 54.99,
           "mid_price_per_kg": 54.79,
           "volume_kg": 16422,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -5929,7 +5929,7 @@
           "avg_price_per_kg": 47.17,
           "mid_price_per_kg": 45.95,
           "volume_kg": 2132,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -5944,7 +5944,7 @@
           "avg_price_per_kg": 46.39,
           "mid_price_per_kg": 43.5,
           "volume_kg": 2199,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -5972,7 +5972,7 @@
           "avg_price_per_kg": 52.6,
           "mid_price_per_kg": 51.9,
           "volume_kg": 1292,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -5987,7 +5987,7 @@
           "avg_price_per_kg": 42.69,
           "mid_price_per_kg": 42.32,
           "volume_kg": 2284,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -6002,7 +6002,7 @@
           "avg_price_per_kg": 40.61,
           "mid_price_per_kg": 40.61,
           "volume_kg": 444,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -6026,10 +6026,10 @@
           "merged_crop_codes": [
             "FG1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 54.6,
-          "mid_price_per_kg": 54.2,
-          "volume_kg": 197,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 75,
+          "mid_price_per_kg": 75,
+          "volume_kg": 19,
           "is_fallback": false
         },
         {
@@ -6054,10 +6054,10 @@
           "merged_crop_codes": [
             "FG1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 57.6,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 57.4,
           "mid_price_per_kg": 60,
-          "volume_kg": 18476,
+          "volume_kg": 17545,
           "is_fallback": true
         },
         {
@@ -6073,7 +6073,7 @@
           "avg_price_per_kg": 68.58,
           "mid_price_per_kg": 71.57,
           "volume_kg": 1598,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -6087,7 +6087,7 @@
           "avg_price_per_kg": 29,
           "mid_price_per_kg": 26.3,
           "volume_kg": 1130,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -6102,7 +6102,7 @@
           "avg_price_per_kg": 26.3,
           "mid_price_per_kg": 26.3,
           "volume_kg": 4564,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -6138,7 +6138,7 @@
     "VEG_033": {
       "food_id": "VEG_033",
       "common_name": "大黃瓜",
-      "wholesale_avg_per_kg": 27.94,
+      "wholesale_avg_per_kg": 27.92,
       "market_count": 16,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -6155,7 +6155,7 @@
           "avg_price_per_kg": 28.9,
           "mid_price_per_kg": 30.6,
           "volume_kg": 5765,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -6169,7 +6169,7 @@
           "avg_price_per_kg": 28.8,
           "mid_price_per_kg": 28.6,
           "volume_kg": 13948,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -6183,7 +6183,7 @@
           "avg_price_per_kg": 29.6,
           "mid_price_per_kg": 29.8,
           "volume_kg": 2942,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -6197,7 +6197,7 @@
           "avg_price_per_kg": 22.6,
           "mid_price_per_kg": 21.6,
           "volume_kg": 2660,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -6225,7 +6225,7 @@
           "avg_price_per_kg": 30.9,
           "mid_price_per_kg": 31.8,
           "volume_kg": 2108,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -6239,7 +6239,7 @@
           "avg_price_per_kg": 25.7,
           "mid_price_per_kg": 25.4,
           "volume_kg": 3231,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -6253,7 +6253,7 @@
           "avg_price_per_kg": 24.8,
           "mid_price_per_kg": 24.8,
           "volume_kg": 925,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -6305,10 +6305,10 @@
           "merged_crop_codes": [
             "FC1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 32,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 31.8,
           "mid_price_per_kg": 30,
-          "volume_kg": 16265,
+          "volume_kg": 14190,
           "is_fallback": true
         },
         {
@@ -6323,7 +6323,7 @@
           "avg_price_per_kg": 33.37,
           "mid_price_per_kg": 33.6,
           "volume_kg": 3584,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -6337,7 +6337,7 @@
           "avg_price_per_kg": 33,
           "mid_price_per_kg": 32.6,
           "volume_kg": 1440,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -6351,7 +6351,7 @@
           "avg_price_per_kg": 33.4,
           "mid_price_per_kg": 34.1,
           "volume_kg": 2422,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -6389,7 +6389,7 @@
           "avg_price_per_kg": 15.4,
           "mid_price_per_kg": 15.4,
           "volume_kg": 2202,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -6403,7 +6403,7 @@
           "avg_price_per_kg": 25,
           "mid_price_per_kg": 25.5,
           "volume_kg": 14627,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -6417,7 +6417,7 @@
           "avg_price_per_kg": 14.5,
           "mid_price_per_kg": 15,
           "volume_kg": 797,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -6431,7 +6431,7 @@
           "avg_price_per_kg": 16.6,
           "mid_price_per_kg": 17.7,
           "volume_kg": 2766,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -6445,7 +6445,7 @@
           "avg_price_per_kg": 12.4,
           "mid_price_per_kg": 11.7,
           "volume_kg": 920,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -6459,7 +6459,7 @@
           "avg_price_per_kg": 10.5,
           "mid_price_per_kg": 10.2,
           "volume_kg": 1100,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -6473,7 +6473,7 @@
           "avg_price_per_kg": 11.3,
           "mid_price_per_kg": 11.3,
           "volume_kg": 800,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -6487,7 +6487,7 @@
           "avg_price_per_kg": 22.3,
           "mid_price_per_kg": 23.9,
           "volume_kg": 163,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -6497,10 +6497,10 @@
           "merged_crop_codes": [
             "FE1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 24.8,
           "mid_price_per_kg": 25,
-          "volume_kg": 10204,
+          "volume_kg": 9574,
           "is_fallback": true
         },
         {
@@ -6515,7 +6515,7 @@
           "avg_price_per_kg": 25.08,
           "mid_price_per_kg": 25.7,
           "volume_kg": 2584,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -6529,7 +6529,7 @@
           "avg_price_per_kg": 13.8,
           "mid_price_per_kg": 14,
           "volume_kg": 1740,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -6543,7 +6543,7 @@
           "avg_price_per_kg": 8.7,
           "mid_price_per_kg": 8.9,
           "volume_kg": 602,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -6564,9 +6564,9 @@
     "VEG_035": {
       "food_id": "VEG_035",
       "common_name": "茄子",
-      "wholesale_avg_per_kg": 36.32,
+      "wholesale_avg_per_kg": 34.9,
       "market_count": 17,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -6582,7 +6582,7 @@
           "avg_price_per_kg": 34.53,
           "mid_price_per_kg": 34.02,
           "volume_kg": 6561,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -6597,7 +6597,7 @@
           "avg_price_per_kg": 32.49,
           "mid_price_per_kg": 31.4,
           "volume_kg": 18515,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -6612,7 +6612,7 @@
           "avg_price_per_kg": 30.89,
           "mid_price_per_kg": 30.41,
           "volume_kg": 3706,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -6626,7 +6626,7 @@
           "avg_price_per_kg": 33.5,
           "mid_price_per_kg": 34.2,
           "volume_kg": 2952,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -6654,7 +6654,7 @@
           "avg_price_per_kg": 32.5,
           "mid_price_per_kg": 32.8,
           "volume_kg": 3010,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -6668,7 +6668,7 @@
           "avg_price_per_kg": 27.9,
           "mid_price_per_kg": 26.9,
           "volume_kg": 3947,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -6682,7 +6682,7 @@
           "avg_price_per_kg": 32.1,
           "mid_price_per_kg": 33.1,
           "volume_kg": 942,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -6706,10 +6706,10 @@
           "merged_crop_codes": [
             "FI2"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 47.6,
-          "mid_price_per_kg": 49,
-          "volume_kg": 124,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 25,
+          "mid_price_per_kg": 25,
+          "volume_kg": 102,
           "is_fallback": false
         },
         {
@@ -6734,10 +6734,10 @@
           "merged_crop_codes": [
             "FI2"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 40.3,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 38.8,
           "mid_price_per_kg": 38.9,
-          "volume_kg": 17346,
+          "volume_kg": 16742,
           "is_fallback": true
         },
         {
@@ -6753,7 +6753,7 @@
           "avg_price_per_kg": 46.2,
           "mid_price_per_kg": 47.29,
           "volume_kg": 1983,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -6767,7 +6767,7 @@
           "avg_price_per_kg": 24.8,
           "mid_price_per_kg": 22.9,
           "volume_kg": 1524,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -6781,7 +6781,7 @@
           "avg_price_per_kg": 23.9,
           "mid_price_per_kg": 24.5,
           "volume_kg": 3954,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -6833,7 +6833,7 @@
           "avg_price_per_kg": 45.6,
           "mid_price_per_kg": 43.6,
           "volume_kg": 1818,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -6847,7 +6847,7 @@
           "avg_price_per_kg": 49.1,
           "mid_price_per_kg": 50,
           "volume_kg": 5915,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -6861,7 +6861,7 @@
           "avg_price_per_kg": 43.2,
           "mid_price_per_kg": 42.2,
           "volume_kg": 1495,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -6875,7 +6875,7 @@
           "avg_price_per_kg": 41.5,
           "mid_price_per_kg": 40.9,
           "volume_kg": 1162,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -6903,7 +6903,7 @@
           "avg_price_per_kg": 41,
           "mid_price_per_kg": 42.1,
           "volume_kg": 1251,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -6917,7 +6917,7 @@
           "avg_price_per_kg": 38.9,
           "mid_price_per_kg": 35.3,
           "volume_kg": 1829,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -6931,7 +6931,7 @@
           "avg_price_per_kg": 29.5,
           "mid_price_per_kg": 26.3,
           "volume_kg": 402,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -6945,7 +6945,7 @@
           "avg_price_per_kg": 70,
           "mid_price_per_kg": 70,
           "volume_kg": 5,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "540",
@@ -6959,7 +6959,7 @@
           "avg_price_per_kg": 45.49,
           "mid_price_per_kg": 45,
           "volume_kg": 246,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -6969,10 +6969,10 @@
           "merged_crop_codes": [
             "FK5"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 43.8,
           "mid_price_per_kg": 45,
-          "volume_kg": 16427,
+          "volume_kg": 16236,
           "is_fallback": true
         },
         {
@@ -6987,7 +6987,7 @@
           "avg_price_per_kg": 43.82,
           "mid_price_per_kg": 44,
           "volume_kg": 2739,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -7001,7 +7001,7 @@
           "avg_price_per_kg": 27.2,
           "mid_price_per_kg": 23.9,
           "volume_kg": 470,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7015,7 +7015,7 @@
           "avg_price_per_kg": 29.1,
           "mid_price_per_kg": 29.1,
           "volume_kg": 4433,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -7053,7 +7053,7 @@
       "wholesale_avg_per_kg": 88.22,
       "market_count": 9,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -7068,7 +7068,7 @@
           "avg_price_per_kg": 131.2,
           "mid_price_per_kg": 131.53,
           "volume_kg": 434,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -7083,7 +7083,7 @@
           "avg_price_per_kg": 125.17,
           "mid_price_per_kg": 123.32,
           "volume_kg": 1953,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -7098,7 +7098,7 @@
           "avg_price_per_kg": 78.27,
           "mid_price_per_kg": 78.09,
           "volume_kg": 126,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -7113,7 +7113,7 @@
           "avg_price_per_kg": 101.69,
           "mid_price_per_kg": 101.99,
           "volume_kg": 106,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -7128,7 +7128,7 @@
           "avg_price_per_kg": 68.57,
           "mid_price_per_kg": 66.9,
           "volume_kg": 498,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -7143,7 +7143,7 @@
           "avg_price_per_kg": 65.84,
           "mid_price_per_kg": 64.7,
           "volume_kg": 683,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -7158,7 +7158,7 @@
           "avg_price_per_kg": 50.35,
           "mid_price_per_kg": 50.7,
           "volume_kg": 600,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -7173,7 +7173,7 @@
           "avg_price_per_kg": 117.52,
           "mid_price_per_kg": 118.32,
           "volume_kg": 879,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7188,16 +7188,16 @@
           "avg_price_per_kg": 55.34,
           "mid_price_per_kg": 55.97,
           "volume_kg": 97,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
     "VEG_038": {
       "food_id": "VEG_038",
       "common_name": "四季豆",
-      "wholesale_avg_per_kg": 71.9,
+      "wholesale_avg_per_kg": 73.88,
       "market_count": 15,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -7212,7 +7212,7 @@
           "avg_price_per_kg": 60,
           "mid_price_per_kg": 59.4,
           "volume_kg": 5992,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -7227,7 +7227,7 @@
           "avg_price_per_kg": 67.29,
           "mid_price_per_kg": 68.78,
           "volume_kg": 12390,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -7241,7 +7241,7 @@
           "avg_price_per_kg": 62.1,
           "mid_price_per_kg": 61.9,
           "volume_kg": 2778,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -7256,7 +7256,7 @@
           "avg_price_per_kg": 52.15,
           "mid_price_per_kg": 54.62,
           "volume_kg": 2368,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -7285,7 +7285,7 @@
           "avg_price_per_kg": 70.89,
           "mid_price_per_kg": 73.53,
           "volume_kg": 2440,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -7300,7 +7300,7 @@
           "avg_price_per_kg": 64,
           "mid_price_per_kg": 56.82,
           "volume_kg": 2797,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -7315,7 +7315,7 @@
           "avg_price_per_kg": 69.2,
           "mid_price_per_kg": 72.64,
           "volume_kg": 912,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -7325,10 +7325,10 @@
           "merged_crop_codes": [
             "FN1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 98.7,
-          "mid_price_per_kg": 97.7,
-          "volume_kg": 342,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 129.7,
+          "mid_price_per_kg": 136.2,
+          "volume_kg": 22,
           "is_fallback": false
         },
         {
@@ -7353,10 +7353,10 @@
           "merged_crop_codes": [
             "FN1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 90.9,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 89.6,
           "mid_price_per_kg": 90,
-          "volume_kg": 9688,
+          "volume_kg": 8272,
           "is_fallback": true
         },
         {
@@ -7372,7 +7372,7 @@
           "avg_price_per_kg": 89.62,
           "mid_price_per_kg": 87.68,
           "volume_kg": 1501,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7387,7 +7387,7 @@
           "avg_price_per_kg": 54.11,
           "mid_price_per_kg": 55.11,
           "volume_kg": 1313,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -7441,7 +7441,7 @@
           "avg_price_per_kg": 46.7,
           "mid_price_per_kg": 43.7,
           "volume_kg": 1318,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -7455,7 +7455,7 @@
           "avg_price_per_kg": 53.7,
           "mid_price_per_kg": 48.6,
           "volume_kg": 1615,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -7469,7 +7469,7 @@
           "avg_price_per_kg": 23.6,
           "mid_price_per_kg": 19.2,
           "volume_kg": 1456,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -7483,7 +7483,7 @@
           "avg_price_per_kg": 25.4,
           "mid_price_per_kg": 22,
           "volume_kg": 841,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -7497,7 +7497,7 @@
           "avg_price_per_kg": 30.6,
           "mid_price_per_kg": 30.8,
           "volume_kg": 631,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -7511,7 +7511,7 @@
           "avg_price_per_kg": 23.9,
           "mid_price_per_kg": 26.7,
           "volume_kg": 732,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -7525,7 +7525,7 @@
           "avg_price_per_kg": 24.8,
           "mid_price_per_kg": 24.6,
           "volume_kg": 345,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -7539,7 +7539,7 @@
           "avg_price_per_kg": 42.94,
           "mid_price_per_kg": 34.9,
           "volume_kg": 1171,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -7553,7 +7553,7 @@
           "avg_price_per_kg": 23.6,
           "mid_price_per_kg": 19,
           "volume_kg": 640,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7567,7 +7567,7 @@
           "avg_price_per_kg": 17.1,
           "mid_price_per_kg": 17.1,
           "volume_kg": 1617,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -7605,7 +7605,7 @@
       "wholesale_avg_per_kg": 16.38,
       "market_count": 10,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -7619,7 +7619,7 @@
           "avg_price_per_kg": 10.9,
           "mid_price_per_kg": 10.3,
           "volume_kg": 2252,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -7633,7 +7633,7 @@
           "avg_price_per_kg": 19.2,
           "mid_price_per_kg": 18.2,
           "volume_kg": 5304,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -7647,7 +7647,7 @@
           "avg_price_per_kg": 19.1,
           "mid_price_per_kg": 17.2,
           "volume_kg": 976,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -7661,7 +7661,7 @@
           "avg_price_per_kg": 15.5,
           "mid_price_per_kg": 15.3,
           "volume_kg": 992,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -7675,7 +7675,7 @@
           "avg_price_per_kg": 14.2,
           "mid_price_per_kg": 14.7,
           "volume_kg": 645,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -7689,7 +7689,7 @@
           "avg_price_per_kg": 16.2,
           "mid_price_per_kg": 16.1,
           "volume_kg": 2203,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -7703,7 +7703,7 @@
           "avg_price_per_kg": 16.7,
           "mid_price_per_kg": 15,
           "volume_kg": 2320,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -7717,7 +7717,7 @@
           "avg_price_per_kg": 25.67,
           "mid_price_per_kg": 27,
           "volume_kg": 3070,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -7731,7 +7731,7 @@
           "avg_price_per_kg": 9.9,
           "mid_price_per_kg": 9.8,
           "volume_kg": 60,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7745,16 +7745,16 @@
           "avg_price_per_kg": 16.4,
           "mid_price_per_kg": 16.4,
           "volume_kg": 886,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
     "VEG_041": {
       "food_id": "VEG_041",
       "common_name": "青蔥",
-      "wholesale_avg_per_kg": 37.67,
+      "wholesale_avg_per_kg": 37.74,
       "market_count": 15,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -7770,7 +7770,7 @@
           "avg_price_per_kg": 31.77,
           "mid_price_per_kg": 28.83,
           "volume_kg": 12140,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -7785,7 +7785,7 @@
           "avg_price_per_kg": 41.3,
           "mid_price_per_kg": 40.26,
           "volume_kg": 21603,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -7800,7 +7800,7 @@
           "avg_price_per_kg": 28.73,
           "mid_price_per_kg": 27.86,
           "volume_kg": 4768,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -7815,7 +7815,7 @@
           "avg_price_per_kg": 29.53,
           "mid_price_per_kg": 27.29,
           "volume_kg": 4843,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -7845,7 +7845,7 @@
           "avg_price_per_kg": 36.15,
           "mid_price_per_kg": 35.29,
           "volume_kg": 6214,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -7860,7 +7860,7 @@
           "avg_price_per_kg": 26,
           "mid_price_per_kg": 28.77,
           "volume_kg": 4173,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -7875,7 +7875,7 @@
           "avg_price_per_kg": 42.04,
           "mid_price_per_kg": 40.89,
           "volume_kg": 680,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -7885,10 +7885,10 @@
           "merged_crop_codes": [
             "SE6"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 65,
-          "mid_price_per_kg": 64.7,
-          "volume_kg": 826,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 67,
+          "mid_price_per_kg": 70,
+          "volume_kg": 50,
           "is_fallback": false
         },
         {
@@ -7914,10 +7914,10 @@
             "SE2",
             "SE6"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 44.06,
-          "mid_price_per_kg": 44.22,
-          "volume_kg": 35396,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 43.09,
+          "mid_price_per_kg": 43.63,
+          "volume_kg": 33388,
           "is_fallback": true
         },
         {
@@ -7933,7 +7933,7 @@
           "avg_price_per_kg": 59.82,
           "mid_price_per_kg": 55.59,
           "volume_kg": 3689,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -7947,7 +7947,7 @@
           "avg_price_per_kg": 22.5,
           "mid_price_per_kg": 20.8,
           "volume_kg": 940,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -7962,7 +7962,7 @@
           "avg_price_per_kg": 16.12,
           "mid_price_per_kg": 16.76,
           "volume_kg": 5188,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -8002,7 +8002,7 @@
           "avg_price_per_kg": 51.34,
           "mid_price_per_kg": 49.1,
           "volume_kg": 2091,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8017,7 +8017,7 @@
           "avg_price_per_kg": 62.13,
           "mid_price_per_kg": 64.68,
           "volume_kg": 3886,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8032,7 +8032,7 @@
           "avg_price_per_kg": 54.05,
           "mid_price_per_kg": 55.86,
           "volume_kg": 859,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8047,7 +8047,7 @@
           "avg_price_per_kg": 33.24,
           "mid_price_per_kg": 30.48,
           "volume_kg": 547,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -8076,7 +8076,7 @@
           "avg_price_per_kg": 34.53,
           "mid_price_per_kg": 33.07,
           "volume_kg": 544,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8090,7 +8090,7 @@
           "avg_price_per_kg": 38.5,
           "mid_price_per_kg": 38.5,
           "volume_kg": 265,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -8104,7 +8104,7 @@
           "avg_price_per_kg": 33.5,
           "mid_price_per_kg": 33.5,
           "volume_kg": 600,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -8114,10 +8114,10 @@
           "merged_crop_codes": [
             "SF1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 50,
           "mid_price_per_kg": 50,
-          "volume_kg": 2184,
+          "volume_kg": 2100,
           "is_fallback": true
         },
         {
@@ -8132,7 +8132,7 @@
           "avg_price_per_kg": 79.65,
           "mid_price_per_kg": 82.2,
           "volume_kg": 288,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -8146,7 +8146,7 @@
           "avg_price_per_kg": 32,
           "mid_price_per_kg": 32,
           "volume_kg": 58,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -8182,9 +8182,9 @@
     "VEG_043": {
       "food_id": "VEG_043",
       "common_name": "芹菜",
-      "wholesale_avg_per_kg": 40.49,
+      "wholesale_avg_per_kg": 40.47,
       "market_count": 14,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -8200,7 +8200,7 @@
           "avg_price_per_kg": 50.98,
           "mid_price_per_kg": 49.92,
           "volume_kg": 3601,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8215,7 +8215,7 @@
           "avg_price_per_kg": 36.88,
           "mid_price_per_kg": 34.93,
           "volume_kg": 9994,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8230,7 +8230,7 @@
           "avg_price_per_kg": 40.87,
           "mid_price_per_kg": 39.86,
           "volume_kg": 1805,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8244,7 +8244,7 @@
           "avg_price_per_kg": 33.9,
           "mid_price_per_kg": 33.5,
           "volume_kg": 1022,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -8259,7 +8259,7 @@
           "avg_price_per_kg": 47.01,
           "mid_price_per_kg": 46.92,
           "volume_kg": 3179,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8274,7 +8274,7 @@
           "avg_price_per_kg": 36.32,
           "mid_price_per_kg": 37.87,
           "volume_kg": 2325,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -8288,7 +8288,7 @@
           "avg_price_per_kg": 34.8,
           "mid_price_per_kg": 35.5,
           "volume_kg": 1740,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -8298,10 +8298,10 @@
           "merged_crop_codes": [
             "LG2"
           ],
-          "trading_date": "2026-12-06",
+          "trading_date": "2026-12-07",
           "avg_price_per_kg": 48.7,
           "mid_price_per_kg": 50,
-          "volume_kg": 250,
+          "volume_kg": 200,
           "is_fallback": false
         },
         {
@@ -8312,10 +8312,10 @@
           "merged_crop_codes": [
             "LG2"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 49.1,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 48.8,
           "mid_price_per_kg": 50,
-          "volume_kg": 9119,
+          "volume_kg": 8860,
           "is_fallback": true
         },
         {
@@ -8330,7 +8330,7 @@
           "avg_price_per_kg": 49.1,
           "mid_price_per_kg": 50.3,
           "volume_kg": 1935,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -8344,7 +8344,7 @@
           "avg_price_per_kg": 28.1,
           "mid_price_per_kg": 24.5,
           "volume_kg": 1118,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -8358,7 +8358,7 @@
           "avg_price_per_kg": 35.1,
           "mid_price_per_kg": 35.8,
           "volume_kg": 2163,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -8410,7 +8410,7 @@
           "avg_price_per_kg": 118,
           "mid_price_per_kg": 116.7,
           "volume_kg": 224,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8424,7 +8424,7 @@
           "avg_price_per_kg": 112.6,
           "mid_price_per_kg": 113.2,
           "volume_kg": 251,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8438,7 +8438,7 @@
           "avg_price_per_kg": 91.4,
           "mid_price_per_kg": 90.4,
           "volume_kg": 122,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8452,7 +8452,7 @@
           "avg_price_per_kg": 80.6,
           "mid_price_per_kg": 82.5,
           "volume_kg": 101,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -8466,7 +8466,7 @@
           "avg_price_per_kg": 75,
           "mid_price_per_kg": 75,
           "volume_kg": 15,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8480,7 +8480,7 @@
           "avg_price_per_kg": 91,
           "mid_price_per_kg": 90,
           "volume_kg": 39,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -8504,10 +8504,10 @@
           "merged_crop_codes": [
             "SG5"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 118.7,
           "mid_price_per_kg": 120,
-          "volume_kg": 738,
+          "volume_kg": 720,
           "is_fallback": true
         },
         {
@@ -8522,7 +8522,7 @@
           "avg_price_per_kg": 59.59,
           "mid_price_per_kg": 62.1,
           "volume_kg": 170,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -8560,7 +8560,7 @@
           "avg_price_per_kg": 82.7,
           "mid_price_per_kg": 81.6,
           "volume_kg": 930,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8574,7 +8574,7 @@
           "avg_price_per_kg": 100.5,
           "mid_price_per_kg": 104,
           "volume_kg": 2886,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8588,7 +8588,7 @@
           "avg_price_per_kg": 73.8,
           "mid_price_per_kg": 75.1,
           "volume_kg": 660,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8630,7 +8630,7 @@
           "avg_price_per_kg": 78.2,
           "mid_price_per_kg": 80.1,
           "volume_kg": 570,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8644,7 +8644,7 @@
           "avg_price_per_kg": 57.3,
           "mid_price_per_kg": 53.5,
           "volume_kg": 681,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -8658,7 +8658,7 @@
           "avg_price_per_kg": 68.5,
           "mid_price_per_kg": 68.5,
           "volume_kg": 600,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -8672,7 +8672,7 @@
           "avg_price_per_kg": 99.9,
           "mid_price_per_kg": 103.9,
           "volume_kg": 490,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -8700,7 +8700,7 @@
           "avg_price_per_kg": 61.8,
           "mid_price_per_kg": 61.8,
           "volume_kg": 343,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -8724,7 +8724,7 @@
           "avg_price_per_kg": 41,
           "mid_price_per_kg": 40.1,
           "volume_kg": 1440,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8738,7 +8738,7 @@
           "avg_price_per_kg": 33.9,
           "mid_price_per_kg": 34.4,
           "volume_kg": 3495,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8752,7 +8752,7 @@
           "avg_price_per_kg": 31,
           "mid_price_per_kg": 29,
           "volume_kg": 2501,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8766,7 +8766,7 @@
           "avg_price_per_kg": 40.2,
           "mid_price_per_kg": 40.7,
           "volume_kg": 1040,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -8794,7 +8794,7 @@
           "avg_price_per_kg": 30.7,
           "mid_price_per_kg": 31.4,
           "volume_kg": 1520,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8808,7 +8808,7 @@
           "avg_price_per_kg": 24.3,
           "mid_price_per_kg": 33.7,
           "volume_kg": 665,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -8822,7 +8822,7 @@
           "avg_price_per_kg": 30.3,
           "mid_price_per_kg": 30,
           "volume_kg": 960,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -8832,10 +8832,10 @@
           "merged_crop_codes": [
             "SC1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 43.8,
           "mid_price_per_kg": 43.8,
-          "volume_kg": 6264,
+          "volume_kg": 5856,
           "is_fallback": true
         },
         {
@@ -8850,7 +8850,7 @@
           "avg_price_per_kg": 31.83,
           "mid_price_per_kg": 30.7,
           "volume_kg": 2791,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -8864,7 +8864,7 @@
           "avg_price_per_kg": 22.4,
           "mid_price_per_kg": 20.3,
           "volume_kg": 1760,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -8878,7 +8878,7 @@
           "avg_price_per_kg": 22,
           "mid_price_per_kg": 22,
           "volume_kg": 75,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -8902,7 +8902,7 @@
       "wholesale_avg_per_kg": 65.74,
       "market_count": 9,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -8916,7 +8916,7 @@
           "avg_price_per_kg": 64.6,
           "mid_price_per_kg": 63.5,
           "volume_kg": 4168,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -8930,7 +8930,7 @@
           "avg_price_per_kg": 63.6,
           "mid_price_per_kg": 62.9,
           "volume_kg": 6472,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -8944,7 +8944,7 @@
           "avg_price_per_kg": 47.8,
           "mid_price_per_kg": 45,
           "volume_kg": 901,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -8958,7 +8958,7 @@
           "avg_price_per_kg": 69.7,
           "mid_price_per_kg": 70.7,
           "volume_kg": 872,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -8972,7 +8972,7 @@
           "avg_price_per_kg": 74.4,
           "mid_price_per_kg": 76.3,
           "volume_kg": 1116,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -8986,7 +8986,7 @@
           "avg_price_per_kg": 84.3,
           "mid_price_per_kg": 80.8,
           "volume_kg": 368,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9000,7 +9000,7 @@
           "avg_price_per_kg": 62.4,
           "mid_price_per_kg": 62.4,
           "volume_kg": 400,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -9014,7 +9014,7 @@
           "avg_price_per_kg": 95.82,
           "mid_price_per_kg": 99.7,
           "volume_kg": 574,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -9028,7 +9028,7 @@
           "avg_price_per_kg": 29,
           "mid_price_per_kg": 29,
           "volume_kg": 168,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -9038,7 +9038,7 @@
       "wholesale_avg_per_kg": 95.94,
       "market_count": 9,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -9052,7 +9052,7 @@
           "avg_price_per_kg": 123.2,
           "mid_price_per_kg": 124.1,
           "volume_kg": 1224,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9066,7 +9066,7 @@
           "avg_price_per_kg": 141.6,
           "mid_price_per_kg": 146.6,
           "volume_kg": 1647,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9080,7 +9080,7 @@
           "avg_price_per_kg": 44.7,
           "mid_price_per_kg": 45,
           "volume_kg": 408,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9094,7 +9094,7 @@
           "avg_price_per_kg": 126,
           "mid_price_per_kg": 126,
           "volume_kg": 6,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9108,7 +9108,7 @@
           "avg_price_per_kg": 102.1,
           "mid_price_per_kg": 102.7,
           "volume_kg": 834,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9122,7 +9122,7 @@
           "avg_price_per_kg": 70,
           "mid_price_per_kg": 120,
           "volume_kg": 96,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9136,7 +9136,7 @@
           "avg_price_per_kg": 75,
           "mid_price_per_kg": 75,
           "volume_kg": 12,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -9150,7 +9150,7 @@
           "avg_price_per_kg": 114.2,
           "mid_price_per_kg": 117.8,
           "volume_kg": 698,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -9164,7 +9164,7 @@
           "avg_price_per_kg": 66.7,
           "mid_price_per_kg": 66.7,
           "volume_kg": 3,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -9174,7 +9174,7 @@
       "wholesale_avg_per_kg": 73.2,
       "market_count": 9,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -9188,7 +9188,7 @@
           "avg_price_per_kg": 63,
           "mid_price_per_kg": 53.7,
           "volume_kg": 330,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9202,7 +9202,7 @@
           "avg_price_per_kg": 59.9,
           "mid_price_per_kg": 53,
           "volume_kg": 879,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9216,7 +9216,7 @@
           "avg_price_per_kg": 45,
           "mid_price_per_kg": 45,
           "volume_kg": 120,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9230,7 +9230,7 @@
           "avg_price_per_kg": 34.1,
           "mid_price_per_kg": 31.8,
           "volume_kg": 33,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9244,7 +9244,7 @@
           "avg_price_per_kg": 123.3,
           "mid_price_per_kg": 130,
           "volume_kg": 90,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9258,7 +9258,7 @@
           "avg_price_per_kg": 85.4,
           "mid_price_per_kg": 90,
           "volume_kg": 66,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9272,7 +9272,7 @@
           "avg_price_per_kg": 75.1,
           "mid_price_per_kg": 75.1,
           "volume_kg": 200,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -9286,7 +9286,7 @@
           "avg_price_per_kg": 90,
           "mid_price_per_kg": 90,
           "volume_kg": 90,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -9300,7 +9300,7 @@
           "avg_price_per_kg": 83,
           "mid_price_per_kg": 84.9,
           "volume_kg": 33,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -9310,7 +9310,7 @@
       "wholesale_avg_per_kg": 80.98,
       "market_count": 9,
       "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -9324,7 +9324,7 @@
           "avg_price_per_kg": 108,
           "mid_price_per_kg": 113.8,
           "volume_kg": 787,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9338,7 +9338,7 @@
           "avg_price_per_kg": 98.6,
           "mid_price_per_kg": 99.1,
           "volume_kg": 477,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9352,7 +9352,7 @@
           "avg_price_per_kg": 45.1,
           "mid_price_per_kg": 44.9,
           "volume_kg": 322,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9366,7 +9366,7 @@
           "avg_price_per_kg": 100,
           "mid_price_per_kg": 100,
           "volume_kg": 60,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9380,7 +9380,7 @@
           "avg_price_per_kg": 90,
           "mid_price_per_kg": 92.9,
           "volume_kg": 279,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9394,7 +9394,7 @@
           "avg_price_per_kg": 77.7,
           "mid_price_per_kg": 69,
           "volume_kg": 81,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9408,7 +9408,7 @@
           "avg_price_per_kg": 72,
           "mid_price_per_kg": 72,
           "volume_kg": 50,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
@@ -9422,7 +9422,7 @@
           "avg_price_per_kg": 97.45,
           "mid_price_per_kg": 105,
           "volume_kg": 255,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -9436,7 +9436,7 @@
           "avg_price_per_kg": 40,
           "mid_price_per_kg": 40,
           "volume_kg": 24,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
@@ -9461,7 +9461,7 @@
           "avg_price_per_kg": 41.82,
           "mid_price_per_kg": 42.19,
           "volume_kg": 3800,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9476,7 +9476,7 @@
           "avg_price_per_kg": 46.1,
           "mid_price_per_kg": 44.6,
           "volume_kg": 12083,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9491,7 +9491,7 @@
           "avg_price_per_kg": 34.94,
           "mid_price_per_kg": 35.72,
           "volume_kg": 2651,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9505,7 +9505,7 @@
           "avg_price_per_kg": 33,
           "mid_price_per_kg": 32.1,
           "volume_kg": 2751,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9519,7 +9519,7 @@
           "avg_price_per_kg": 38.1,
           "mid_price_per_kg": 37.7,
           "volume_kg": 1986,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9534,7 +9534,7 @@
           "avg_price_per_kg": 35.89,
           "mid_price_per_kg": 30.4,
           "volume_kg": 4067,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9548,7 +9548,7 @@
           "avg_price_per_kg": 24.5,
           "mid_price_per_kg": 25,
           "volume_kg": 99,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "540",
@@ -9576,7 +9576,7 @@
           "avg_price_per_kg": 52.46,
           "mid_price_per_kg": 51.6,
           "volume_kg": 3346,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -9604,7 +9604,7 @@
           "avg_price_per_kg": 34.5,
           "mid_price_per_kg": 34.8,
           "volume_kg": 1710,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "950",
@@ -9643,7 +9643,7 @@
           "avg_price_per_kg": 25.14,
           "mid_price_per_kg": 24.87,
           "volume_kg": 3583,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9658,7 +9658,7 @@
           "avg_price_per_kg": 25.94,
           "mid_price_per_kg": 25.24,
           "volume_kg": 4241,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9673,7 +9673,7 @@
           "avg_price_per_kg": 21.03,
           "mid_price_per_kg": 20.45,
           "volume_kg": 1983,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9687,7 +9687,7 @@
           "avg_price_per_kg": 20.5,
           "mid_price_per_kg": 20.7,
           "volume_kg": 561,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9701,7 +9701,7 @@
           "avg_price_per_kg": 21.5,
           "mid_price_per_kg": 21.3,
           "volume_kg": 1624,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9716,7 +9716,7 @@
           "avg_price_per_kg": 18.83,
           "mid_price_per_kg": 18.67,
           "volume_kg": 2234,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9730,7 +9730,7 @@
           "avg_price_per_kg": 19.2,
           "mid_price_per_kg": 19.6,
           "volume_kg": 1065,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -9758,7 +9758,7 @@
           "avg_price_per_kg": 21.4,
           "mid_price_per_kg": 20.5,
           "volume_kg": 552,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "540",
@@ -9782,10 +9782,10 @@
           "merged_crop_codes": [
             "FH3"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 25.8,
           "mid_price_per_kg": 26,
-          "volume_kg": 5973,
+          "volume_kg": 5600,
           "is_fallback": true
         },
         {
@@ -9800,7 +9800,7 @@
           "avg_price_per_kg": 26.22,
           "mid_price_per_kg": 28.1,
           "volume_kg": 805,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -9814,7 +9814,7 @@
           "avg_price_per_kg": 15.1,
           "mid_price_per_kg": 15.4,
           "volume_kg": 980,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -9828,7 +9828,7 @@
           "avg_price_per_kg": 10,
           "mid_price_per_kg": 10,
           "volume_kg": 491,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -9880,7 +9880,7 @@
           "avg_price_per_kg": 83.5,
           "mid_price_per_kg": 84.8,
           "volume_kg": 1368,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -9894,7 +9894,7 @@
           "avg_price_per_kg": 77.9,
           "mid_price_per_kg": 77.7,
           "volume_kg": 3692,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -9908,7 +9908,7 @@
           "avg_price_per_kg": 80.3,
           "mid_price_per_kg": 80.6,
           "volume_kg": 478,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -9922,7 +9922,7 @@
           "avg_price_per_kg": 82.9,
           "mid_price_per_kg": 82.3,
           "volume_kg": 228,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -9936,7 +9936,7 @@
           "avg_price_per_kg": 77.9,
           "mid_price_per_kg": 79.3,
           "volume_kg": 715,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -9950,7 +9950,7 @@
           "avg_price_per_kg": 73.2,
           "mid_price_per_kg": 76.8,
           "volume_kg": 132,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -9978,7 +9978,7 @@
           "avg_price_per_kg": 112.24,
           "mid_price_per_kg": 110.4,
           "volume_kg": 245,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10044,17 +10044,17 @@
           "avg_price_per_kg": 368.4,
           "mid_price_per_kg": 364,
           "volume_kg": 280,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
     "VEG_055": {
       "food_id": "VEG_055",
       "common_name": "韭菜花",
-      "wholesale_avg_per_kg": 113.22,
+      "wholesale_avg_per_kg": 114.72,
       "market_count": 9,
-      "latest_trading_date": "2026-12-06",
-      "has_fallback_market": false,
+      "latest_trading_date": "2026-12-07",
+      "has_fallback_market": true,
       "markets": [
         {
           "market_code": "104",
@@ -10068,7 +10068,7 @@
           "avg_price_per_kg": 91.7,
           "mid_price_per_kg": 91.7,
           "volume_kg": 274,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -10082,7 +10082,7 @@
           "avg_price_per_kg": 134.9,
           "mid_price_per_kg": 152.6,
           "volume_kg": 549,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -10096,7 +10096,7 @@
           "avg_price_per_kg": 110,
           "mid_price_per_kg": 109,
           "volume_kg": 82,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -10110,7 +10110,7 @@
           "avg_price_per_kg": 133.3,
           "mid_price_per_kg": 132.2,
           "volume_kg": 27,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -10124,7 +10124,7 @@
           "avg_price_per_kg": 130.8,
           "mid_price_per_kg": 129.6,
           "volume_kg": 93,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -10138,7 +10138,7 @@
           "avg_price_per_kg": 60,
           "mid_price_per_kg": 60,
           "volume_kg": 18,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -10148,10 +10148,10 @@
           "merged_crop_codes": [
             "SF3"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 129.5,
-          "mid_price_per_kg": 128.4,
-          "volume_kg": 42,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 143,
+          "mid_price_per_kg": 143.8,
+          "volume_kg": 20,
           "is_fallback": false
         },
         {
@@ -10166,7 +10166,7 @@
           "avg_price_per_kg": 134.2,
           "mid_price_per_kg": 152.9,
           "volume_kg": 132,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10180,16 +10180,16 @@
           "avg_price_per_kg": 94.6,
           "mid_price_per_kg": 107.7,
           "volume_kg": 83,
-          "is_fallback": false
+          "is_fallback": true
         }
       ]
     },
     "VEG_056": {
       "food_id": "VEG_056",
       "common_name": "菜豆",
-      "wholesale_avg_per_kg": 51.5,
+      "wholesale_avg_per_kg": 48.07,
       "market_count": 14,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -10204,7 +10204,7 @@
           "avg_price_per_kg": 50.4,
           "mid_price_per_kg": 50.2,
           "volume_kg": 902,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -10218,7 +10218,7 @@
           "avg_price_per_kg": 48.8,
           "mid_price_per_kg": 49.2,
           "volume_kg": 2870,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -10232,7 +10232,7 @@
           "avg_price_per_kg": 51.8,
           "mid_price_per_kg": 50.3,
           "volume_kg": 825,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -10246,7 +10246,7 @@
           "avg_price_per_kg": 37.4,
           "mid_price_per_kg": 32.1,
           "volume_kg": 807,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -10260,7 +10260,7 @@
           "avg_price_per_kg": 48,
           "mid_price_per_kg": 47.9,
           "volume_kg": 1152,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -10274,7 +10274,7 @@
           "avg_price_per_kg": 33.2,
           "mid_price_per_kg": 31.2,
           "volume_kg": 861,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -10288,7 +10288,7 @@
           "avg_price_per_kg": 37,
           "mid_price_per_kg": 37,
           "volume_kg": 200,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -10312,10 +10312,10 @@
           "merged_crop_codes": [
             "FM1"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 115.1,
-          "mid_price_per_kg": 108.5,
-          "volume_kg": 35,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 66.7,
+          "mid_price_per_kg": 66.7,
+          "volume_kg": 15,
           "is_fallback": false
         },
         {
@@ -10326,10 +10326,10 @@
           "merged_crop_codes": [
             "FM1"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 58.1,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 58.5,
           "mid_price_per_kg": 60,
-          "volume_kg": 8516,
+          "volume_kg": 8487,
           "is_fallback": true
         },
         {
@@ -10344,7 +10344,7 @@
           "avg_price_per_kg": 74.11,
           "mid_price_per_kg": 80,
           "volume_kg": 509,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10358,7 +10358,7 @@
           "avg_price_per_kg": 42,
           "mid_price_per_kg": 42.5,
           "volume_kg": 294,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -10393,7 +10393,7 @@
     "VEG_057": {
       "food_id": "VEG_057",
       "common_name": "芥菜",
-      "wholesale_avg_per_kg": 17.91,
+      "wholesale_avg_per_kg": 17.92,
       "market_count": 15,
       "latest_trading_date": "2026-12-06",
       "has_fallback_market": true,
@@ -10411,7 +10411,7 @@
           "avg_price_per_kg": 19.92,
           "mid_price_per_kg": 18.32,
           "volume_kg": 4658,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -10426,7 +10426,7 @@
           "avg_price_per_kg": 20.73,
           "mid_price_per_kg": 19.53,
           "volume_kg": 7550,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -10441,7 +10441,7 @@
           "avg_price_per_kg": 18.25,
           "mid_price_per_kg": 18.41,
           "volume_kg": 3216,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -10455,7 +10455,7 @@
           "avg_price_per_kg": 17.5,
           "mid_price_per_kg": 12.9,
           "volume_kg": 1820,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "260",
@@ -10483,7 +10483,7 @@
           "avg_price_per_kg": 18.3,
           "mid_price_per_kg": 19.8,
           "volume_kg": 5060,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -10498,7 +10498,7 @@
           "avg_price_per_kg": 10.61,
           "mid_price_per_kg": 10.97,
           "volume_kg": 1890,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -10513,7 +10513,7 @@
           "avg_price_per_kg": 13.66,
           "mid_price_per_kg": 13.66,
           "volume_kg": 700,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "514",
@@ -10538,10 +10538,10 @@
             "LJ3",
             "LJ4"
           ],
-          "trading_date": "2026-12-04",
-          "avg_price_per_kg": 21.71,
-          "mid_price_per_kg": 22.2,
-          "volume_kg": 24053,
+          "trading_date": "2026-12-05",
+          "avg_price_per_kg": 21.81,
+          "mid_price_per_kg": 22.27,
+          "volume_kg": 22983,
           "is_fallback": true
         },
         {
@@ -10557,7 +10557,7 @@
           "avg_price_per_kg": 23.34,
           "mid_price_per_kg": 23.75,
           "volume_kg": 1910,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -10572,7 +10572,7 @@
           "avg_price_per_kg": 19.22,
           "mid_price_per_kg": 18.39,
           "volume_kg": 3200,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10587,7 +10587,7 @@
           "avg_price_per_kg": 13.35,
           "mid_price_per_kg": 13.4,
           "volume_kg": 1882,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -10640,7 +10640,7 @@
           "avg_price_per_kg": 15.2,
           "mid_price_per_kg": 14.7,
           "volume_kg": 3302,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -10654,7 +10654,7 @@
           "avg_price_per_kg": 15,
           "mid_price_per_kg": 14.6,
           "volume_kg": 5508,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -10668,7 +10668,7 @@
           "avg_price_per_kg": 15.6,
           "mid_price_per_kg": 15.2,
           "volume_kg": 690,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -10682,7 +10682,7 @@
           "avg_price_per_kg": 15.2,
           "mid_price_per_kg": 15,
           "volume_kg": 1447,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -10696,7 +10696,7 @@
           "avg_price_per_kg": 14.6,
           "mid_price_per_kg": 15.7,
           "volume_kg": 3700,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -10710,7 +10710,7 @@
           "avg_price_per_kg": 14.2,
           "mid_price_per_kg": 14.1,
           "volume_kg": 1952,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -10724,7 +10724,7 @@
           "avg_price_per_kg": 14.4,
           "mid_price_per_kg": 14.4,
           "volume_kg": 1400,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "512",
@@ -10752,7 +10752,7 @@
           "avg_price_per_kg": 22.4,
           "mid_price_per_kg": 23.2,
           "volume_kg": 1172,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "648",
@@ -10762,10 +10762,10 @@
           "merged_crop_codes": [
             "SW1"
           ],
-          "trading_date": "2026-12-04",
+          "trading_date": "2026-12-05",
           "avg_price_per_kg": 14.5,
           "mid_price_per_kg": 15,
-          "volume_kg": 22448,
+          "volume_kg": 21660,
           "is_fallback": true
         },
         {
@@ -10780,7 +10780,7 @@
           "avg_price_per_kg": 20.53,
           "mid_price_per_kg": 20.9,
           "volume_kg": 850,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "830",
@@ -10794,7 +10794,7 @@
           "avg_price_per_kg": 12.4,
           "mid_price_per_kg": 11.9,
           "volume_kg": 1470,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10808,7 +10808,7 @@
           "avg_price_per_kg": 9.2,
           "mid_price_per_kg": 9.3,
           "volume_kg": 560,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -10843,9 +10843,9 @@
     "VEG_059": {
       "food_id": "VEG_059",
       "common_name": "甜豌豆",
-      "wholesale_avg_per_kg": 103.99,
+      "wholesale_avg_per_kg": 104.27,
       "market_count": 11,
-      "latest_trading_date": "2026-12-06",
+      "latest_trading_date": "2026-12-07",
       "has_fallback_market": true,
       "markets": [
         {
@@ -10860,7 +10860,7 @@
           "avg_price_per_kg": 115.2,
           "mid_price_per_kg": 113.9,
           "volume_kg": 591,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -10874,7 +10874,7 @@
           "avg_price_per_kg": 136.1,
           "mid_price_per_kg": 138.2,
           "volume_kg": 1373,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -10888,7 +10888,7 @@
           "avg_price_per_kg": 99.8,
           "mid_price_per_kg": 94.6,
           "volume_kg": 252,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -10902,7 +10902,7 @@
           "avg_price_per_kg": 108.1,
           "mid_price_per_kg": 117.3,
           "volume_kg": 78,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -10916,7 +10916,7 @@
           "avg_price_per_kg": 84,
           "mid_price_per_kg": 83.5,
           "volume_kg": 383,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -10930,7 +10930,7 @@
           "avg_price_per_kg": 55.5,
           "mid_price_per_kg": 38.2,
           "volume_kg": 131,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "420",
@@ -10954,10 +10954,10 @@
           "merged_crop_codes": [
             "FL6"
           ],
-          "trading_date": "2026-12-06",
-          "avg_price_per_kg": 129.5,
-          "mid_price_per_kg": 131,
-          "volume_kg": 380,
+          "trading_date": "2026-12-07",
+          "avg_price_per_kg": 132.5,
+          "mid_price_per_kg": 130.9,
+          "volume_kg": 153,
           "is_fallback": false
         },
         {
@@ -10972,7 +10972,7 @@
           "avg_price_per_kg": 105.94,
           "mid_price_per_kg": 107.3,
           "volume_kg": 235,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "900",
@@ -10986,7 +10986,7 @@
           "avg_price_per_kg": 89.8,
           "mid_price_per_kg": 94.9,
           "volume_kg": 74,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "930",
@@ -11024,7 +11024,7 @@
           "avg_price_per_kg": 440,
           "mid_price_per_kg": 440,
           "volume_kg": 6,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "109",
@@ -11038,7 +11038,7 @@
           "avg_price_per_kg": 273.5,
           "mid_price_per_kg": 265.7,
           "volume_kg": 263,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "220",
@@ -11052,7 +11052,7 @@
           "avg_price_per_kg": 171.2,
           "mid_price_per_kg": 145.4,
           "volume_kg": 12.2,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -11066,7 +11066,7 @@
           "avg_price_per_kg": 260,
           "mid_price_per_kg": 260,
           "volume_kg": 3,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "338",
@@ -11080,7 +11080,7 @@
           "avg_price_per_kg": 164.5,
           "mid_price_per_kg": 157.4,
           "volume_kg": 18,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "400",
@@ -11094,7 +11094,7 @@
           "avg_price_per_kg": 99,
           "mid_price_per_kg": 99,
           "volume_kg": 3,
-          "is_fallback": false
+          "is_fallback": true
         },
         {
           "market_code": "800",
