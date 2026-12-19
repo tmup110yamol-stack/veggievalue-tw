@@ -1,40 +1,35 @@
 {
   "snapshot_date": "2026-12-19",
-  "generated_at": "2026-12-19T00:38:16.205Z",
+  "generated_at": "2026-12-19T22:58:00.430Z",
   "source_mode": "LIVE",
   "parse_log": {
-    "total_raw_records": 3907,
-    "accepted_records": 3884,
+    "total_raw_records": 3118,
+    "accepted_records": 3100,
     "deduplicated_count": 0,
     "skipped_missing_fields": 0,
     "skipped_non_kg": 0,
     "skipped_non_positive": 0,
-    "skipped_outliers": 23,
-    "fallback_market_count": 578,
+    "skipped_outliers": 18,
+    "fallback_market_count": 573,
     "notes": [
       "Excluded outlier: SA6 @ 豐原區(420) 2026-12-18 price=5 (median=20.4)",
+      "Excluded outlier: ME1 @ 桃農(338) 2026-12-18 price=8.8 (median=36.1)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-18 price=21.3 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-16 price=22.8 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-15 price=23.5 (median=100.0)",
-      "Excluded outlier: MK1 @ 桃農(338) 2026-12-13 price=22.6 (median=100.0)",
-      "Excluded outlier: FY2 @ 花蓮市(950) 2026-12-18 price=35 (median=10.2)",
-      "Excluded outlier: FY2 @ 台東市(930) 2026-12-15 price=100 (median=10.2)",
-      "Excluded outlier: LK2 @ 三重區(241) 2026-12-13 price=6.3 (median=26.3)",
+      "Excluded outlier: FY2 @ 花蓮市(950) 2026-12-18 price=35 (median=10.3)",
+      "Excluded outlier: FY2 @ 台東市(930) 2026-12-15 price=100 (median=10.3)",
       "Excluded outlier: LI2 @ 鳳山區(830) 2026-12-16 price=4 (median=25.0)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-18 price=5.8 (median=49.6)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-16 price=8.2 (median=49.6)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-15 price=3.1 (median=49.6)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-13 price=4 (median=49.6)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-18 price=8.2 (median=57.7)",
-      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-16 price=10.8 (median=57.7)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-15 price=9.9 (median=57.7)",
-      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-15 price=9 (median=57.7)",
-      "Excluded outlier: MI1 @ 屏東市(900) 2026-12-13 price=20 (median=90.0)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-18 price=5.8 (median=50.3)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-16 price=8.2 (median=50.3)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-15 price=3.1 (median=50.3)",
+      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-18 price=8.2 (median=59.3)",
+      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-16 price=10.8 (median=59.3)",
+      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-15 price=9.9 (median=59.3)",
+      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-15 price=9 (median=59.3)",
       "Excluded outlier: FU2 @ 屏東市(900) 2026-12-16 price=10 (median=65.1)",
       "Excluded outlier: FU2 @ 屏東市(900) 2026-12-15 price=15.3 (median=65.1)",
-      "Excluded outlier: FM1 @ 屏東市(900) 2026-12-13 price=10 (median=49.7)",
-      "Excluded outlier: LJ3 @ 鳳山區(830) 2026-12-13 price=1 (median=14.1)",
-      "Excluded outlier: SW1 @ 永靖鄉(512) 2026-12-15 price=50 (median=12.7)"
+      "Excluded outlier: SW1 @ 永靖鄉(512) 2026-12-15 price=50 (median=12.8)"
     ]
   },
   "prices": {
@@ -1504,8 +1499,8 @@
     "VEG_008": {
       "food_id": "VEG_008",
       "common_name": "紅莧菜",
-      "wholesale_avg_per_kg": 31.45,
-      "market_count": 6,
+      "wholesale_avg_per_kg": 33.74,
+      "market_count": 5,
       "latest_trading_date": "2026-12-19",
       "has_fallback_market": true,
       "markets": [
@@ -1536,20 +1531,6 @@
           "mid_price_per_kg": 31.3,
           "volume_kg": 80,
           "is_fallback": false
-        },
-        {
-          "market_code": "220",
-          "market_name": "板橋區",
-          "crop_code": "LM1",
-          "crop_name": "莧菜-紅莧菜",
-          "merged_crop_codes": [
-            "LM1"
-          ],
-          "trading_date": "2026-12-13",
-          "avg_price_per_kg": 20,
-          "mid_price_per_kg": 20,
-          "volume_kg": 75,
-          "is_fallback": true
         },
         {
           "market_code": "241",
@@ -3176,7 +3157,7 @@
     "VEG_016": {
       "food_id": "VEG_016",
       "common_name": "金針菇",
-      "wholesale_avg_per_kg": 25.72,
+      "wholesale_avg_per_kg": 25.79,
       "market_count": 8,
       "latest_trading_date": "2026-12-19",
       "has_fallback_market": true,
@@ -3245,9 +3226,9 @@
           "merged_crop_codes": [
             "ME1"
           ],
-          "trading_date": "2026-12-18",
-          "avg_price_per_kg": 8.8,
-          "mid_price_per_kg": 8.6,
+          "trading_date": "2026-12-16",
+          "avg_price_per_kg": 9.3,
+          "mid_price_per_kg": 9.2,
           "volume_kg": 5050,
           "is_fallback": true
         },
@@ -5571,8 +5552,8 @@
     "VEG_030": {
       "food_id": "VEG_030",
       "common_name": "皇宮菜",
-      "wholesale_avg_per_kg": 47.2,
-      "market_count": 11,
+      "wholesale_avg_per_kg": 50.89,
+      "market_count": 9,
       "latest_trading_date": "2026-12-19",
       "has_fallback_market": true,
       "markets": [
@@ -5637,20 +5618,6 @@
           "is_fallback": true
         },
         {
-          "market_code": "260",
-          "market_name": "宜蘭市",
-          "crop_code": "LE1",
-          "crop_name": "皇宮菜-小葉",
-          "merged_crop_codes": [
-            "LE1"
-          ],
-          "trading_date": "2026-12-13",
-          "avg_price_per_kg": 40,
-          "mid_price_per_kg": 40,
-          "volume_kg": 2650,
-          "is_fallback": true
-        },
-        {
           "market_code": "338",
           "market_name": "桃農",
           "crop_code": "LE1",
@@ -5677,20 +5644,6 @@
           "avg_price_per_kg": 31.1,
           "mid_price_per_kg": 30.75,
           "volume_kg": 40,
-          "is_fallback": true
-        },
-        {
-          "market_code": "420",
-          "market_name": "豐原區",
-          "crop_code": "LE1",
-          "crop_name": "皇宮菜-小葉",
-          "merged_crop_codes": [
-            "LE1"
-          ],
-          "trading_date": "2026-12-13",
-          "avg_price_per_kg": 21.2,
-          "mid_price_per_kg": 21.3,
-          "volume_kg": 410,
           "is_fallback": true
         },
         {
@@ -9953,8 +9906,8 @@
     "VEG_053": {
       "food_id": "VEG_053",
       "common_name": "龍鬚菜",
-      "wholesale_avg_per_kg": 62.81,
-      "market_count": 10,
+      "wholesale_avg_per_kg": 67.9,
+      "market_count": 9,
       "latest_trading_date": "2026-12-19",
       "has_fallback_market": true,
       "markets": [
@@ -10068,20 +10021,6 @@
           "avg_price_per_kg": 94.67,
           "mid_price_per_kg": 97.8,
           "volume_kg": 300,
-          "is_fallback": true
-        },
-        {
-          "market_code": "900",
-          "market_name": "屏東市",
-          "crop_code": "FU2",
-          "crop_name": "隼人瓜-瓜苗",
-          "merged_crop_codes": [
-            "FU2"
-          ],
-          "trading_date": "2026-12-13",
-          "avg_price_per_kg": 17,
-          "mid_price_per_kg": 17,
-          "volume_kg": 80,
           "is_fallback": true
         },
         {
@@ -10319,8 +10258,8 @@
     "VEG_056": {
       "food_id": "VEG_056",
       "common_name": "菜豆",
-      "wholesale_avg_per_kg": 48.1,
-      "market_count": 14,
+      "wholesale_avg_per_kg": 49.01,
+      "market_count": 13,
       "latest_trading_date": "2026-12-19",
       "has_fallback_market": true,
       "markets": [
@@ -10476,20 +10415,6 @@
           "avg_price_per_kg": 53.17,
           "mid_price_per_kg": 53.8,
           "volume_kg": 571,
-          "is_fallback": true
-        },
-        {
-          "market_code": "830",
-          "market_name": "鳳山區",
-          "crop_code": "FM1",
-          "crop_name": "菜豆-白色",
-          "merged_crop_codes": [
-            "FM1"
-          ],
-          "trading_date": "2026-12-13",
-          "avg_price_per_kg": 36.4,
-          "mid_price_per_kg": 36.4,
-          "volume_kg": 220,
           "is_fallback": true
         },
         {
