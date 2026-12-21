@@ -1,50 +1,42 @@
 {
   "snapshot_date": "2026-12-21",
-  "generated_at": "2026-12-21T02:46:07.042Z",
+  "generated_at": "2026-12-21T23:09:16.739Z",
   "source_mode": "LIVE",
   "parse_log": {
-    "total_raw_records": 4389,
-    "accepted_records": 4363,
+    "total_raw_records": 3590,
+    "accepted_records": 3572,
     "deduplicated_count": 0,
     "skipped_missing_fields": 0,
     "skipped_non_kg": 0,
     "skipped_non_positive": 0,
-    "skipped_outliers": 26,
-    "fallback_market_count": 726,
+    "skipped_outliers": 18,
+    "fallback_market_count": 696,
     "notes": [
       "Excluded outlier: SA6 @ 豐原區(420) 2026-12-18 price=5 (median=20.4)",
-      "Excluded outlier: ME1 @ 桃農(338) 2026-12-20 price=8.8 (median=36.1)",
-      "Excluded outlier: ME1 @ 桃農(338) 2026-12-19 price=8.3 (median=36.1)",
-      "Excluded outlier: ME1 @ 桃農(338) 2026-12-18 price=8.8 (median=36.1)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-20 price=21.9 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-19 price=20.8 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-18 price=21.3 (median=100.0)",
       "Excluded outlier: MK1 @ 桃農(338) 2026-12-16 price=22.8 (median=100.0)",
-      "Excluded outlier: MK1 @ 桃農(338) 2026-12-15 price=23.5 (median=100.0)",
-      "Excluded outlier: FY2 @ 花蓮市(950) 2026-12-18 price=35 (median=10.0)",
-      "Excluded outlier: FY2 @ 台東市(930) 2026-12-15 price=100 (median=10.0)",
-      "Excluded outlier: LK2 @ 鳳山區(830) 2026-12-20 price=3.3 (median=25.3)",
-      "Excluded outlier: LK2 @ 屏東市(900) 2026-12-20 price=2.5 (median=25.3)",
-      "Excluded outlier: LI2 @ 鳳山區(830) 2026-12-16 price=4 (median=22.8)",
-      "Excluded outlier: LE1 @ 屏東市(900) 2026-12-20 price=6.7 (median=59.6)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-18 price=5.8 (median=52.9)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-16 price=8.2 (median=52.9)",
-      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-15 price=3.1 (median=52.9)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-20 price=8.2 (median=62.6)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-18 price=8.2 (median=62.6)",
-      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-16 price=10.8 (median=62.6)",
-      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-15 price=9.9 (median=62.6)",
-      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-15 price=9 (median=62.6)",
-      "Excluded outlier: FU2 @ 屏東市(900) 2026-12-16 price=10 (median=64.9)",
-      "Excluded outlier: FU2 @ 屏東市(900) 2026-12-15 price=15.3 (median=64.9)",
-      "Excluded outlier: SW1 @ 永靖鄉(512) 2026-12-15 price=50 (median=12.9)"
+      "Excluded outlier: FY2 @ 花蓮市(950) 2026-12-18 price=35 (median=9.9)",
+      "Excluded outlier: LK2 @ 鳳山區(830) 2026-12-20 price=3.3 (median=24.4)",
+      "Excluded outlier: LK2 @ 屏東市(900) 2026-12-20 price=2.5 (median=24.4)",
+      "Excluded outlier: LI2 @ 鳳山區(830) 2026-12-16 price=4 (median=20.7)",
+      "Excluded outlier: LE1 @ 屏東市(900) 2026-12-20 price=6.7 (median=62.2)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-18 price=5.8 (median=53.9)",
+      "Excluded outlier: FN1 @ 鳳山區(830) 2026-12-16 price=8.2 (median=53.9)",
+      "Excluded outlier: SE6 @ 花蓮市(950) 2026-12-21 price=10 (median=50.5)",
+      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-20 price=8.2 (median=65.3)",
+      "Excluded outlier: MJ1 @ 鳳山區(830) 2026-12-18 price=8.2 (median=65.3)",
+      "Excluded outlier: MJ1 @ 屏東市(900) 2026-12-16 price=10.8 (median=65.3)",
+      "Excluded outlier: FU2 @ 屏東市(900) 2026-12-16 price=10 (median=64.7)",
+      "Excluded outlier: SW1 @ 永靖鄉(512) 2026-12-21 price=50 (median=13.2)"
     ]
   },
   "prices": {
     "VEG_001": {
       "food_id": "VEG_001",
       "common_name": "高麗菜",
-      "wholesale_avg_per_kg": 23.31,
+      "wholesale_avg_per_kg": 22.86,
       "market_count": 17,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -177,11 +169,11 @@
           "merged_crop_codes": [
             "LA1"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 15.7,
-          "mid_price_per_kg": 15,
-          "volume_kg": 13144,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 10.2,
+          "mid_price_per_kg": 10,
+          "volume_kg": 10795,
+          "is_fallback": false
         },
         {
           "market_code": "514",
@@ -287,16 +279,15 @@
           "market_code": "950",
           "market_name": "花蓮市",
           "crop_code": "LA1",
-          "crop_name": "甘藍-初秋 / 甘藍-改良種",
+          "crop_name": "甘藍-初秋",
           "merged_crop_codes": [
-            "LA1",
-            "LA2"
+            "LA1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 28.09,
-          "mid_price_per_kg": 28.46,
-          "volume_kg": 3967,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 25.9,
+          "mid_price_per_kg": 26.2,
+          "volume_kg": 4447,
+          "is_fallback": false
         }
       ]
     },
@@ -501,9 +492,9 @@
     "VEG_003": {
       "food_id": "VEG_003",
       "common_name": "地瓜葉",
-      "wholesale_avg_per_kg": 14.56,
+      "wholesale_avg_per_kg": 14.65,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -668,20 +659,20 @@
           "merged_crop_codes": [
             "LO1"
           ],
-          "trading_date": "2026-12-17",
-          "avg_price_per_kg": 11,
-          "mid_price_per_kg": 11,
-          "volume_kg": 10,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 12,
+          "mid_price_per_kg": 12,
+          "volume_kg": 8,
+          "is_fallback": false
         }
       ]
     },
     "VEG_004": {
       "food_id": "VEG_004",
       "common_name": "大陸妹",
-      "wholesale_avg_per_kg": 21.13,
+      "wholesale_avg_per_kg": 20.3,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -846,11 +837,11 @@
           "merged_crop_codes": [
             "LI5"
           ],
-          "trading_date": "2026-12-17",
-          "avg_price_per_kg": 30,
-          "mid_price_per_kg": 30,
-          "volume_kg": 7,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 20,
+          "mid_price_per_kg": 20,
+          "volume_kg": 7.5,
+          "is_fallback": false
         }
       ]
     },
@@ -1071,8 +1062,8 @@
     "VEG_006": {
       "food_id": "VEG_006",
       "common_name": "小白菜",
-      "wholesale_avg_per_kg": 18.72,
-      "market_count": 16,
+      "wholesale_avg_per_kg": 19.47,
+      "market_count": 15,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
@@ -1210,20 +1201,6 @@
           "is_fallback": false
         },
         {
-          "market_code": "540",
-          "market_name": "南投市",
-          "crop_code": "LB1",
-          "crop_name": "小白菜-土白菜",
-          "merged_crop_codes": [
-            "LB1"
-          ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 7.43,
-          "mid_price_per_kg": 20,
-          "volume_kg": 257,
-          "is_fallback": true
-        },
-        {
           "market_code": "648",
           "market_name": "西螺鎮",
           "crop_code": "LB2",
@@ -1315,8 +1292,8 @@
     "VEG_007": {
       "food_id": "VEG_007",
       "common_name": "青江菜",
-      "wholesale_avg_per_kg": 26.52,
-      "market_count": 13,
+      "wholesale_avg_per_kg": 26.27,
+      "market_count": 14,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
@@ -1501,6 +1478,20 @@
           "mid_price_per_kg": 15.7,
           "volume_kg": 1095,
           "is_fallback": true
+        },
+        {
+          "market_code": "950",
+          "market_name": "花蓮市",
+          "crop_code": "LD1",
+          "crop_name": "青江白菜-小梗",
+          "merged_crop_codes": [
+            "LD1"
+          ],
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 23,
+          "mid_price_per_kg": 23,
+          "volume_kg": 31,
+          "is_fallback": false
         }
       ]
     },
@@ -1821,7 +1812,7 @@
     "VEG_010": {
       "food_id": "VEG_010",
       "common_name": "白花椰菜",
-      "wholesale_avg_per_kg": 23.51,
+      "wholesale_avg_per_kg": 23.83,
       "market_count": 17,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -1946,11 +1937,11 @@
           "merged_crop_codes": [
             "FB1"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 14.7,
-          "mid_price_per_kg": 14,
-          "volume_kg": 7677,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 18.4,
+          "mid_price_per_kg": 18,
+          "volume_kg": 1997,
+          "is_fallback": false
         },
         {
           "market_code": "514",
@@ -2060,18 +2051,18 @@
           "merged_crop_codes": [
             "FB1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 23.3,
-          "mid_price_per_kg": 24.2,
-          "volume_kg": 235,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 25.1,
+          "mid_price_per_kg": 25.5,
+          "volume_kg": 690,
+          "is_fallback": false
         }
       ]
     },
     "VEG_011": {
       "food_id": "VEG_011",
       "common_name": "紅蘿蔔",
-      "wholesale_avg_per_kg": 27.44,
+      "wholesale_avg_per_kg": 27.13,
       "market_count": 15,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -2291,11 +2282,11 @@
             "SB2",
             "SB1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 40.9,
-          "mid_price_per_kg": 40.33,
-          "volume_kg": 260,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 36.2,
+          "mid_price_per_kg": 35.96,
+          "volume_kg": 656,
+          "is_fallback": false
         }
       ]
     },
@@ -2698,7 +2689,7 @@
     "VEG_014": {
       "food_id": "VEG_014",
       "common_name": "小黃瓜",
-      "wholesale_avg_per_kg": 52.73,
+      "wholesale_avg_per_kg": 53.7,
       "market_count": 16,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -2921,18 +2912,18 @@
           "merged_crop_codes": [
             "FD1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 58.1,
-          "mid_price_per_kg": 63,
-          "volume_kg": 1176,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 73.6,
+          "mid_price_per_kg": 79,
+          "volume_kg": 529.5,
+          "is_fallback": false
         }
       ]
     },
     "VEG_015": {
       "food_id": "VEG_015",
       "common_name": "牛番茄",
-      "wholesale_avg_per_kg": 19.53,
+      "wholesale_avg_per_kg": 19.21,
       "market_count": 16,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -3155,18 +3146,18 @@
           "merged_crop_codes": [
             "FJ3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 24.4,
-          "mid_price_per_kg": 25.7,
-          "volume_kg": 366,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 19.2,
+          "mid_price_per_kg": 19.9,
+          "volume_kg": 1170,
+          "is_fallback": false
         }
       ]
     },
     "VEG_016": {
       "food_id": "VEG_016",
       "common_name": "金針菇",
-      "wholesale_avg_per_kg": 30.06,
+      "wholesale_avg_per_kg": 30,
       "market_count": 8,
       "latest_trading_date": "2026-12-20",
       "has_fallback_market": true,
@@ -3235,10 +3226,10 @@
           "merged_crop_codes": [
             "ME1"
           ],
-          "trading_date": "2026-12-16",
-          "avg_price_per_kg": 9.3,
-          "mid_price_per_kg": 9.2,
-          "volume_kg": 5050,
+          "trading_date": "2026-12-20",
+          "avg_price_per_kg": 8.8,
+          "mid_price_per_kg": 8.6,
+          "volume_kg": 3500,
           "is_fallback": true
         },
         {
@@ -3476,9 +3467,9 @@
     "VEG_019": {
       "food_id": "VEG_019",
       "common_name": "甜玉米",
-      "wholesale_avg_per_kg": 15.65,
+      "wholesale_avg_per_kg": 15.22,
       "market_count": 14,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -3672,20 +3663,20 @@
           "merged_crop_codes": [
             "FY6"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 27.1,
-          "mid_price_per_kg": 28.5,
-          "volume_kg": 956,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 21.1,
+          "mid_price_per_kg": 20.2,
+          "volume_kg": 2009,
+          "is_fallback": false
         }
       ]
     },
     "VEG_020": {
       "food_id": "VEG_020",
       "common_name": "南瓜",
-      "wholesale_avg_per_kg": 15.49,
+      "wholesale_avg_per_kg": 15.53,
       "market_count": 15,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -3902,11 +3893,11 @@
           "merged_crop_codes": [
             "FT1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 14.7,
-          "mid_price_per_kg": 15.2,
-          "volume_kg": 3016,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 15.2,
+          "mid_price_per_kg": 15.4,
+          "volume_kg": 3292.5,
+          "is_fallback": false
         }
       ]
     },
@@ -4339,9 +4330,9 @@
     "VEG_023": {
       "food_id": "VEG_023",
       "common_name": "A菜",
-      "wholesale_avg_per_kg": 31.34,
+      "wholesale_avg_per_kg": 31.65,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -4515,11 +4506,11 @@
           "merged_crop_codes": [
             "LI3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 51,
-          "mid_price_per_kg": 50.6,
-          "volume_kg": 74.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 54.8,
+          "mid_price_per_kg": 57.4,
+          "volume_kg": 76.5,
+          "is_fallback": false
         }
       ]
     },
@@ -4704,7 +4695,7 @@
     "VEG_025": {
       "food_id": "VEG_025",
       "common_name": "大白菜",
-      "wholesale_avg_per_kg": 14.04,
+      "wholesale_avg_per_kg": 14.64,
       "market_count": 17,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -4837,10 +4828,10 @@
           "merged_crop_codes": [
             "LC1"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 16.3,
-          "mid_price_per_kg": 16,
-          "volume_kg": 20948,
+          "trading_date": "2026-12-19",
+          "avg_price_per_kg": 14.8,
+          "mid_price_per_kg": 14,
+          "volume_kg": 13499,
           "is_fallback": true
         },
         {
@@ -4946,25 +4937,25 @@
         {
           "market_code": "950",
           "market_name": "花蓮市",
-          "crop_code": "LC3",
-          "crop_name": "包心白-包頭蓮",
+          "crop_code": "LC1",
+          "crop_name": "包心白-包白",
           "merged_crop_codes": [
-            "LC3"
+            "LC1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 15.4,
-          "mid_price_per_kg": 15.5,
-          "volume_kg": 818.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 27.1,
+          "mid_price_per_kg": 27.1,
+          "volume_kg": 680,
+          "is_fallback": false
         }
       ]
     },
     "VEG_026": {
       "food_id": "VEG_026",
       "common_name": "娃娃菜",
-      "wholesale_avg_per_kg": 41.12,
+      "wholesale_avg_per_kg": 39.92,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -5129,11 +5120,11 @@
           "merged_crop_codes": [
             "LJ5"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 68.6,
-          "mid_price_per_kg": 70.7,
-          "volume_kg": 196.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 54.2,
+          "mid_price_per_kg": 53.5,
+          "volume_kg": 163,
+          "is_fallback": false
         }
       ]
     },
@@ -5318,9 +5309,9 @@
     "VEG_028": {
       "food_id": "VEG_028",
       "common_name": "紅鳳菜",
-      "wholesale_avg_per_kg": 35.86,
+      "wholesale_avg_per_kg": 36.31,
       "market_count": 10,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -5457,11 +5448,11 @@
           "merged_crop_codes": [
             "LQ1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 17.9,
-          "mid_price_per_kg": 19.2,
-          "volume_kg": 78,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 22.4,
+          "mid_price_per_kg": 21.6,
+          "volume_kg": 98,
+          "is_fallback": false
         }
       ]
     },
@@ -5576,9 +5567,9 @@
     "VEG_030": {
       "food_id": "VEG_030",
       "common_name": "皇宮菜",
-      "wholesale_avg_per_kg": 56.39,
+      "wholesale_avg_per_kg": 55.92,
       "market_count": 9,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -5705,20 +5696,20 @@
           "merged_crop_codes": [
             "LE2"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 46.2,
-          "mid_price_per_kg": 47.6,
-          "volume_kg": 71,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 42,
+          "mid_price_per_kg": 44,
+          "volume_kg": 106,
+          "is_fallback": false
         }
       ]
     },
     "VEG_031": {
       "food_id": "VEG_031",
       "common_name": "絲瓜",
-      "wholesale_avg_per_kg": 31.55,
-      "market_count": 15,
-      "latest_trading_date": "2026-12-20",
+      "wholesale_avg_per_kg": 31.63,
+      "market_count": 16,
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -5834,6 +5825,20 @@
           "is_fallback": true
         },
         {
+          "market_code": "512",
+          "market_name": "永靖鄉",
+          "crop_code": "FF1",
+          "crop_name": "絲瓜",
+          "merged_crop_codes": [
+            "FF1"
+          ],
+          "trading_date": "2026-12-17",
+          "avg_price_per_kg": 34.3,
+          "mid_price_per_kg": 34,
+          "volume_kg": 926,
+          "is_fallback": true
+        },
+        {
           "market_code": "514",
           "market_name": "溪湖鎮",
           "crop_code": "FF1",
@@ -5925,20 +5930,20 @@
           "merged_crop_codes": [
             "FF1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 28.3,
-          "mid_price_per_kg": 29.7,
-          "volume_kg": 306.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 26.8,
+          "mid_price_per_kg": 29,
+          "volume_kg": 420.5,
+          "is_fallback": false
         }
       ]
     },
     "VEG_032": {
       "food_id": "VEG_032",
       "common_name": "苦瓜",
-      "wholesale_avg_per_kg": 39.19,
-      "market_count": 16,
-      "latest_trading_date": "2026-12-20",
+      "wholesale_avg_per_kg": 39.79,
+      "market_count": 17,
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -6060,6 +6065,20 @@
           "is_fallback": true
         },
         {
+          "market_code": "512",
+          "market_name": "永靖鄉",
+          "crop_code": "FG1",
+          "crop_name": "苦瓜-白大米",
+          "merged_crop_codes": [
+            "FG1"
+          ],
+          "trading_date": "2026-12-19",
+          "avg_price_per_kg": 46.7,
+          "mid_price_per_kg": 46,
+          "volume_kg": 500,
+          "is_fallback": true
+        },
+        {
           "market_code": "514",
           "market_name": "溪湖鎮",
           "crop_code": "FG1",
@@ -6162,25 +6181,26 @@
         {
           "market_code": "950",
           "market_name": "花蓮市",
-          "crop_code": "FG4",
-          "crop_name": "苦瓜-翠綠",
+          "crop_code": "FG1",
+          "crop_name": "苦瓜-白大米 / 苦瓜-翠綠",
           "merged_crop_codes": [
+            "FG1",
             "FG4"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 55,
-          "mid_price_per_kg": 55,
-          "volume_kg": 36,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 57.68,
+          "mid_price_per_kg": 55.93,
+          "volume_kg": 177,
+          "is_fallback": false
         }
       ]
     },
     "VEG_033": {
       "food_id": "VEG_033",
       "common_name": "大黃瓜",
-      "wholesale_avg_per_kg": 23.37,
+      "wholesale_avg_per_kg": 23.76,
       "market_count": 16,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -6303,11 +6323,11 @@
           "merged_crop_codes": [
             "FC1"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 25,
-          "mid_price_per_kg": 25,
-          "volume_kg": 93,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 31.2,
+          "mid_price_per_kg": 31,
+          "volume_kg": 140,
+          "is_fallback": false
         },
         {
           "market_code": "514",
@@ -6618,7 +6638,7 @@
     "VEG_035": {
       "food_id": "VEG_035",
       "common_name": "茄子",
-      "wholesale_avg_per_kg": 22.8,
+      "wholesale_avg_per_kg": 22.84,
       "market_count": 17,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -6747,11 +6767,11 @@
           "merged_crop_codes": [
             "FI2"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 40.2,
-          "mid_price_per_kg": 40,
-          "volume_kg": 906,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 25.3,
+          "mid_price_per_kg": 25,
+          "volume_kg": 200,
+          "is_fallback": false
         },
         {
           "market_code": "514",
@@ -6859,20 +6879,20 @@
           "merged_crop_codes": [
             "FI2"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 17.9,
-          "mid_price_per_kg": 19.3,
-          "volume_kg": 640,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 33.5,
+          "mid_price_per_kg": 37.1,
+          "volume_kg": 363.5,
+          "is_fallback": false
         }
       ]
     },
     "VEG_036": {
       "food_id": "VEG_036",
       "common_name": "青椒",
-      "wholesale_avg_per_kg": 37.9,
+      "wholesale_avg_per_kg": 37.43,
       "market_count": 16,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -7093,11 +7113,11 @@
           "merged_crop_codes": [
             "FK5"
           ],
-          "trading_date": "2026-12-18",
-          "avg_price_per_kg": 38,
-          "mid_price_per_kg": 38,
-          "volume_kg": 190,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 30.4,
+          "mid_price_per_kg": 31,
+          "volume_kg": 54,
+          "is_fallback": false
         }
       ]
     },
@@ -7249,7 +7269,7 @@
     "VEG_038": {
       "food_id": "VEG_038",
       "common_name": "四季豆",
-      "wholesale_avg_per_kg": 59.55,
+      "wholesale_avg_per_kg": 59.3,
       "market_count": 15,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
@@ -7465,20 +7485,20 @@
             "FN1",
             "FN3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 59.78,
-          "mid_price_per_kg": 65.76,
-          "volume_kg": 451.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 56.12,
+          "mid_price_per_kg": 58.62,
+          "volume_kg": 395.5,
+          "is_fallback": false
         }
       ]
     },
     "VEG_039": {
       "food_id": "VEG_039",
       "common_name": "秋葵",
-      "wholesale_avg_per_kg": 45.14,
+      "wholesale_avg_per_kg": 40.3,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -7643,11 +7663,11 @@
           "merged_crop_codes": [
             "FA1"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 73,
-          "mid_price_per_kg": 73,
-          "volume_kg": 4,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 15,
+          "mid_price_per_kg": 15,
+          "volume_kg": 11,
+          "is_fallback": false
         }
       ]
     },
@@ -8006,9 +8026,9 @@
     "VEG_042": {
       "food_id": "VEG_042",
       "common_name": "韭菜",
-      "wholesale_avg_per_kg": 57.4,
+      "wholesale_avg_per_kg": 57.43,
       "market_count": 13,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -8192,11 +8212,11 @@
             "SF1",
             "SF4"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 53.84,
-          "mid_price_per_kg": 53.76,
-          "volume_kg": 183.5,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 54.15,
+          "mid_price_per_kg": 56.13,
+          "volume_kg": 200,
+          "is_fallback": false
         }
       ]
     },
@@ -8429,8 +8449,8 @@
     "VEG_044": {
       "food_id": "VEG_044",
       "common_name": "蒜頭",
-      "wholesale_avg_per_kg": 91.92,
-      "market_count": 10,
+      "wholesale_avg_per_kg": 92.69,
+      "market_count": 9,
       "latest_trading_date": "2026-12-20",
       "has_fallback_market": true,
       "markets": [
@@ -8558,20 +8578,6 @@
           "avg_price_per_kg": 65.27,
           "mid_price_per_kg": 61.3,
           "volume_kg": 134,
-          "is_fallback": true
-        },
-        {
-          "market_code": "900",
-          "market_name": "屏東市",
-          "crop_code": "SG5",
-          "crop_name": "大蒜-蒜頭",
-          "merged_crop_codes": [
-            "SG5"
-          ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 85,
-          "mid_price_per_kg": 85,
-          "volume_kg": 18,
           "is_fallback": true
         }
       ]
@@ -9493,9 +9499,9 @@
     "VEG_051": {
       "food_id": "VEG_051",
       "common_name": "櫛瓜",
-      "wholesale_avg_per_kg": 28.27,
+      "wholesale_avg_per_kg": 25.71,
       "market_count": 12,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -9660,24 +9666,25 @@
           "market_code": "950",
           "market_name": "花蓮市",
           "crop_code": "FT5",
-          "crop_name": "南瓜-青如意",
+          "crop_name": "南瓜-青如意 / 南瓜-黃如意",
           "merged_crop_codes": [
-            "FT5"
+            "FT5",
+            "FT3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 53,
-          "mid_price_per_kg": 53,
-          "volume_kg": 101,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 22.3,
+          "mid_price_per_kg": 17.84,
+          "volume_kg": 2120,
+          "is_fallback": false
         }
       ]
     },
     "VEG_052": {
       "food_id": "VEG_052",
       "common_name": "扁蒲",
-      "wholesale_avg_per_kg": 17.29,
+      "wholesale_avg_per_kg": 17.81,
       "market_count": 16,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -9901,20 +9908,20 @@
           "merged_crop_codes": [
             "FH3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 19.9,
-          "mid_price_per_kg": 20,
-          "volume_kg": 388,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 28.2,
+          "mid_price_per_kg": 28.8,
+          "volume_kg": 177,
+          "is_fallback": false
         }
       ]
     },
     "VEG_053": {
       "food_id": "VEG_053",
       "common_name": "龍鬚菜",
-      "wholesale_avg_per_kg": 63.61,
+      "wholesale_avg_per_kg": 63.62,
       "market_count": 9,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -10037,11 +10044,11 @@
           "merged_crop_codes": [
             "FU2"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 55.3,
-          "mid_price_per_kg": 56.2,
-          "volume_kg": 326,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 55.4,
+          "mid_price_per_kg": 55.2,
+          "volume_kg": 202.5,
+          "is_fallback": false
         }
       ]
     },
@@ -10292,9 +10299,9 @@
     "VEG_056": {
       "food_id": "VEG_056",
       "common_name": "菜豆",
-      "wholesale_avg_per_kg": 47.7,
+      "wholesale_avg_per_kg": 47.93,
       "market_count": 14,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -10403,11 +10410,11 @@
           "merged_crop_codes": [
             "FM2"
           ],
-          "trading_date": "2026-12-15",
-          "avg_price_per_kg": 46.7,
-          "mid_price_per_kg": 46,
-          "volume_kg": 679,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 50,
+          "mid_price_per_kg": 50,
+          "volume_kg": 100,
+          "is_fallback": false
         },
         {
           "market_code": "514",
@@ -10499,9 +10506,9 @@
     "VEG_057": {
       "food_id": "VEG_057",
       "common_name": "芥菜",
-      "wholesale_avg_per_kg": 14.96,
+      "wholesale_avg_per_kg": 15.36,
       "market_count": 15,
-      "latest_trading_date": "2026-12-20",
+      "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
         {
@@ -10714,19 +10721,19 @@
           "merged_crop_codes": [
             "LJ3"
           ],
-          "trading_date": "2026-12-19",
-          "avg_price_per_kg": 15.4,
-          "mid_price_per_kg": 15.4,
-          "volume_kg": 1273,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 21.4,
+          "mid_price_per_kg": 20.9,
+          "volume_kg": 639,
+          "is_fallback": false
         }
       ]
     },
     "VEG_058": {
       "food_id": "VEG_058",
       "common_name": "球莖甘藍",
-      "wholesale_avg_per_kg": 15.4,
-      "market_count": 15,
+      "wholesale_avg_per_kg": 15.73,
+      "market_count": 16,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
@@ -10826,6 +10833,20 @@
           "avg_price_per_kg": 11.8,
           "mid_price_per_kg": 11.9,
           "volume_kg": 400,
+          "is_fallback": true
+        },
+        {
+          "market_code": "512",
+          "market_name": "永靖鄉",
+          "crop_code": "SW1",
+          "crop_name": "球莖甘藍",
+          "merged_crop_codes": [
+            "SW1"
+          ],
+          "trading_date": "2026-12-19",
+          "avg_price_per_kg": 19.4,
+          "mid_price_per_kg": 19,
+          "volume_kg": 2651,
           "is_fallback": true
         },
         {
@@ -10934,19 +10955,19 @@
           "merged_crop_codes": [
             "SW1"
           ],
-          "trading_date": "2026-12-18",
-          "avg_price_per_kg": 21.3,
-          "mid_price_per_kg": 23.7,
-          "volume_kg": 120,
-          "is_fallback": true
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 22.5,
+          "mid_price_per_kg": 22.8,
+          "volume_kg": 128,
+          "is_fallback": false
         }
       ]
     },
     "VEG_059": {
       "food_id": "VEG_059",
       "common_name": "甜豌豆",
-      "wholesale_avg_per_kg": 77.93,
-      "market_count": 10,
+      "wholesale_avg_per_kg": 78.12,
+      "market_count": 11,
       "latest_trading_date": "2026-12-21",
       "has_fallback_market": true,
       "markets": [
@@ -11089,6 +11110,20 @@
           "mid_price_per_kg": 100,
           "volume_kg": 26,
           "is_fallback": true
+        },
+        {
+          "market_code": "950",
+          "market_name": "花蓮市",
+          "crop_code": "FL6",
+          "crop_name": "豌豆-甜豌豆",
+          "merged_crop_codes": [
+            "FL6"
+          ],
+          "trading_date": "2026-12-21",
+          "avg_price_per_kg": 80,
+          "mid_price_per_kg": 80,
+          "volume_kg": 11,
+          "is_fallback": false
         }
       ]
     },
