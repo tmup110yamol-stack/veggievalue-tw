@@ -1,10 +1,10 @@
 {
   "version": "v1-beta",
   "latest_date": "2026-12-31",
-  "generated_at": "2026-12-31T04:58:43.471Z",
+  "generated_at": "2026-12-31T08:52:24.824Z",
   "data_file": "/data/daily_prices.json",
   "history_file": "/data/history/2026-12-31.json",
-  "sha256": "0382882de8678b7aef6d44f7ef61a5e816aa1eaf7b65811f44506b74ec8da7a9",
+  "sha256": "5a5f9cc65a8c729f8f4a257303e65b9068bd57836298f0a9be34f713c9267073",
   "source_mode": "LIVE",
   "vegetable_count": 60
 }
